@@ -1,0 +1,1472 @@
+2025-08-15 22:51:26,065 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-08-15 22:51:26,066 - configs.logger_config - INFO - 📁 Загружено 3 активных пользователей
+2025-08-15 22:51:26,088 - configs.logger_config - INFO - Запуск Telegram бота для WebUI...
+2025-08-15 22:51:42,527 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-15 22:51:45,118 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-15 22:52:51,801 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-15 22:52:52,438 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-15 22:53:03,276 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-15 22:53:03,900 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-15 22:53:10,972 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-15 22:53:19,740 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-15 22:53:20,149 - configs.logger_config - INFO - 🚀 ЗАПУСК ПАРАЛЛЕЛЬНОЙ ГЕНЕРАЦИИ И МОНИТОРИНГА
+2025-08-15 22:53:20,153 - configs.logger_config - INFO - 🚀 Запуск мониторинга прогресса
+2025-08-15 22:53:20,153 - configs.logger_config - INFO - 📤 Отправка запроса на генерацию: http://127.0.0.1:7860/sdapi/v1/txt2img
+2025-08-15 22:53:21,320 - configs.logger_config - INFO - ✅ Генерация началась!
+2025-08-15 22:53:21,450 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-15 22:53:22,600 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-15 22:53:23,751 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-15 22:53:25,003 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-15 22:53:26,183 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-15 22:53:27,376 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-15 22:53:28,567 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-15 22:53:29,769 - configs.logger_config - INFO - 📊 Прогресс обновлен: 4.3%
+2025-08-15 22:53:30,964 - configs.logger_config - INFO - 📊 Прогресс обновлен: 7.7%
+2025-08-15 22:53:32,173 - configs.logger_config - INFO - 📊 Прогресс обновлен: 11.0%
+2025-08-15 22:53:33,442 - configs.logger_config - INFO - 📊 Прогресс обновлен: 11.0%
+2025-08-15 22:53:34,739 - configs.logger_config - INFO - 📊 Прогресс обновлен: 14.3%
+2025-08-15 22:53:36,005 - configs.logger_config - INFO - 📊 Прогресс обновлен: 14.3%
+2025-08-15 22:53:37,220 - configs.logger_config - INFO - 📊 Прогресс обновлен: 17.7%
+2025-08-15 22:53:38,427 - configs.logger_config - INFO - 📊 Прогресс обновлен: 21.0%
+2025-08-15 22:53:39,669 - configs.logger_config - INFO - 📊 Прогресс обновлен: 21.0%
+2025-08-15 22:53:40,877 - configs.logger_config - INFO - 📊 Прогресс обновлен: 24.3%
+2025-08-15 22:53:42,080 - configs.logger_config - INFO - 📊 Прогресс обновлен: 27.7%
+2025-08-15 22:53:43,288 - configs.logger_config - INFO - 📊 Прогресс обновлен: 27.7%
+2025-08-15 22:53:44,497 - configs.logger_config - INFO - 📊 Прогресс обновлен: 31.0%
+2025-08-15 22:53:45,707 - configs.logger_config - INFO - 📊 Прогресс обновлен: 31.0%
+2025-08-15 22:53:46,903 - configs.logger_config - INFO - 📊 Прогресс обновлен: 34.3%
+2025-08-15 22:53:48,140 - configs.logger_config - INFO - 📊 Прогресс обновлен: 34.3%
+2025-08-15 22:53:49,419 - configs.logger_config - INFO - 📊 Прогресс обновлен: 37.7%
+2025-08-15 22:53:50,701 - configs.logger_config - INFO - 📊 Прогресс обновлен: 41.0%
+2025-08-15 22:53:51,926 - configs.logger_config - INFO - 📊 Прогресс обновлен: 41.0%
+2025-08-15 22:53:53,152 - configs.logger_config - INFO - 📊 Прогресс обновлен: 44.3%
+2025-08-15 22:53:54,350 - configs.logger_config - INFO - 📊 Прогресс обновлен: 47.7%
+2025-08-15 22:53:55,580 - configs.logger_config - INFO - 📊 Прогресс обновлен: 47.7%
+2025-08-15 22:53:56,885 - configs.logger_config - INFO - 📊 Прогресс обновлен: 51.0%
+2025-08-15 22:53:58,070 - configs.logger_config - INFO - 📊 Прогресс обновлен: 54.3%
+2025-08-15 22:53:59,312 - configs.logger_config - INFO - 📊 Прогресс обновлен: 54.3%
+2025-08-15 22:54:00,564 - configs.logger_config - INFO - 📊 Прогресс обновлен: 57.7%
+2025-08-15 22:54:01,775 - configs.logger_config - INFO - 📊 Прогресс обновлен: 61.0%
+2025-08-15 22:54:03,067 - configs.logger_config - INFO - 📊 Прогресс обновлен: 61.0%
+2025-08-15 22:54:04,344 - configs.logger_config - INFO - 📊 Прогресс обновлен: 64.3%
+2025-08-15 22:54:05,555 - configs.logger_config - INFO - 📊 Прогресс обновлен: 67.7%
+2025-08-15 22:54:06,769 - configs.logger_config - INFO - 📊 Прогресс обновлен: 67.7%
+2025-08-15 22:54:09,167 - configs.logger_config - INFO - 📊 Прогресс обновлен: 71.0%
+2025-08-15 22:54:10,362 - configs.logger_config - INFO - 📊 Прогресс обновлен: 74.3%
+2025-08-15 22:54:11,603 - configs.logger_config - INFO - 📊 Прогресс обновлен: 77.7%
+2025-08-15 22:54:12,779 - configs.logger_config - INFO - 📊 Прогресс обновлен: 77.7%
+2025-08-15 22:54:14,003 - configs.logger_config - INFO - 📊 Прогресс обновлен: 81.0%
+2025-08-15 22:54:16,408 - configs.logger_config - INFO - 📊 Прогресс обновлен: 84.3%
+2025-08-15 22:54:17,628 - configs.logger_config - INFO - 📊 Прогресс обновлен: 87.7%
+2025-08-15 22:54:20,009 - configs.logger_config - INFO - 📊 Прогресс обновлен: 91.0%
+2025-08-15 22:54:21,208 - configs.logger_config - INFO - 📊 Прогресс обновлен: 91.0%
+2025-08-15 22:54:22,395 - configs.logger_config - INFO - 📊 Прогресс обновлен: 94.3%
+2025-08-15 22:54:24,854 - configs.logger_config - INFO - 📊 Прогресс обновлен: 97.7%
+2025-08-15 22:54:44,411 - configs.logger_config - INFO - 📊 Прогресс обновлен: 97.7%
+2025-08-15 22:55:25,850 - configs.logger_config - INFO - 📊 Прогресс обновлен: 100.0%
+2025-08-15 22:55:26,315 - configs.logger_config - INFO - 🎉 Генерация завершена!
+2025-08-15 22:55:26,882 - configs.logger_config - INFO - 📥 Получен ответ: 200
+2025-08-15 22:55:28,347 - configs.logger_config - INFO - ✅ ИЗОБРАЖЕНИЕ УСПЕШНО СГЕНЕРИРОВАНО И ОТПРАВЛЕНО
+2025-08-15 22:55:29,573 - configs.logger_config - INFO - Лог с фото отправлен в логгер-бот: generated_images/image_20250815_225526_.png
+2025-08-15 22:55:54,493 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-15 22:55:56,818 - configs.logger_config - INFO - 🌐 Промпт переведен: 'трахает резиновую вагину' -> 'Fucks rubber vagina'
+2025-08-15 22:55:56,819 - configs.logger_config - INFO - 🚀 ЗАПУСК ПАРАЛЛЕЛЬНОЙ ГЕНЕРАЦИИ И МОНИТОРИНГА
+2025-08-15 22:55:56,819 - configs.logger_config - INFO - 🚀 Запуск мониторинга прогресса
+2025-08-15 22:55:56,819 - configs.logger_config - INFO - 📤 Отправка запроса на генерацию: http://127.0.0.1:7860/sdapi/v1/txt2img
+2025-08-15 22:55:58,030 - configs.logger_config - INFO - ✅ Генерация началась!
+2025-08-15 22:55:58,175 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-15 22:55:59,336 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-15 22:56:00,552 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-15 22:56:01,774 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-15 22:56:03,047 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-15 22:56:04,222 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-15 22:56:05,402 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-15 22:56:06,629 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-15 22:56:07,851 - configs.logger_config - INFO - 📊 Прогресс обновлен: 4.3%
+2025-08-15 22:56:09,226 - configs.logger_config - INFO - 📊 Прогресс обновлен: 7.7%
+2025-08-15 22:56:10,417 - configs.logger_config - INFO - 📊 Прогресс обновлен: 11.0%
+2025-08-15 22:56:11,615 - configs.logger_config - INFO - 📊 Прогресс обновлен: 11.0%
+2025-08-15 22:56:12,899 - configs.logger_config - INFO - 📊 Прогресс обновлен: 14.3%
+2025-08-15 22:56:14,112 - configs.logger_config - INFO - 📊 Прогресс обновлен: 17.7%
+2025-08-15 22:56:15,324 - configs.logger_config - INFO - 📊 Прогресс обновлен: 17.7%
+2025-08-15 22:56:16,518 - configs.logger_config - INFO - 📊 Прогресс обновлен: 21.0%
+2025-08-15 22:56:17,723 - configs.logger_config - INFO - 📊 Прогресс обновлен: 24.3%
+2025-08-15 22:56:18,923 - configs.logger_config - INFO - 📊 Прогресс обновлен: 24.3%
+2025-08-15 22:56:20,131 - configs.logger_config - INFO - 📊 Прогресс обновлен: 27.7%
+2025-08-15 22:56:21,341 - configs.logger_config - INFO - 📊 Прогресс обновлен: 27.7%
+2025-08-15 22:56:22,525 - configs.logger_config - INFO - 📊 Прогресс обновлен: 31.0%
+2025-08-15 22:56:23,745 - configs.logger_config - INFO - 📊 Прогресс обновлен: 34.3%
+2025-08-15 22:56:24,927 - configs.logger_config - INFO - 📊 Прогресс обновлен: 34.3%
+2025-08-15 22:56:26,133 - configs.logger_config - INFO - 📊 Прогресс обновлен: 34.3%
+2025-08-15 22:56:27,314 - configs.logger_config - INFO - 📊 Прогресс обновлен: 37.7%
+2025-08-15 22:56:28,547 - configs.logger_config - INFO - 📊 Прогресс обновлен: 41.0%
+2025-08-15 22:56:29,800 - configs.logger_config - INFO - 📊 Прогресс обновлен: 44.3%
+2025-08-15 22:56:30,996 - configs.logger_config - INFO - 📊 Прогресс обновлен: 44.3%
+2025-08-15 22:56:32,235 - configs.logger_config - INFO - 📊 Прогресс обновлен: 47.7%
+2025-08-15 22:56:33,436 - configs.logger_config - INFO - 📊 Прогресс обновлен: 51.0%
+2025-08-15 22:56:34,636 - configs.logger_config - INFO - 📊 Прогресс обновлен: 51.0%
+2025-08-15 22:56:35,858 - configs.logger_config - INFO - 📊 Прогресс обновлен: 54.3%
+2025-08-15 22:56:37,089 - configs.logger_config - INFO - 📊 Прогресс обновлен: 54.3%
+2025-08-15 22:56:38,281 - configs.logger_config - INFO - 📊 Прогресс обновлен: 57.7%
+2025-08-15 22:56:39,491 - configs.logger_config - INFO - 📊 Прогресс обновлен: 61.0%
+2025-08-15 22:56:41,984 - configs.logger_config - INFO - 📊 Прогресс обновлен: 64.3%
+2025-08-15 22:56:43,205 - configs.logger_config - INFO - 📊 Прогресс обновлен: 67.7%
+2025-08-15 22:56:45,679 - configs.logger_config - INFO - 📊 Прогресс обновлен: 67.7%
+2025-08-15 22:56:46,902 - configs.logger_config - INFO - 📊 Прогресс обновлен: 71.0%
+2025-08-15 22:56:48,089 - configs.logger_config - INFO - 📊 Прогресс обновлен: 74.3%
+2025-08-15 22:56:49,324 - configs.logger_config - INFO - 📊 Прогресс обновлен: 77.7%
+2025-08-15 22:56:51,824 - configs.logger_config - INFO - 📊 Прогресс обновлен: 81.0%
+2025-08-15 22:56:53,031 - configs.logger_config - INFO - 📊 Прогресс обновлен: 81.0%
+2025-08-15 22:56:54,311 - configs.logger_config - INFO - 📊 Прогресс обновлен: 84.3%
+2025-08-15 22:56:55,493 - configs.logger_config - INFO - 📊 Прогресс обновлен: 87.7%
+2025-08-15 22:56:57,913 - configs.logger_config - INFO - 📊 Прогресс обновлен: 91.0%
+2025-08-15 22:56:59,102 - configs.logger_config - INFO - 📊 Прогресс обновлен: 94.3%
+2025-08-15 22:57:01,456 - configs.logger_config - INFO - 📊 Прогресс обновлен: 97.7%
+2025-08-15 22:57:21,891 - configs.logger_config - INFO - 📊 Прогресс обновлен: 97.7%
+2025-08-15 22:57:41,531 - configs.logger_config - INFO - 📥 Получен ответ: 200
+2025-08-15 22:57:41,532 - configs.logger_config - INFO - 🛑 Мониторинг прогресса остановлен
+2025-08-15 22:57:42,855 - configs.logger_config - INFO - ✅ ИЗОБРАЖЕНИЕ УСПЕШНО СГЕНЕРИРОВАНО И ОТПРАВЛЕНО
+2025-08-15 22:57:44,404 - configs.logger_config - INFO - Лог с фото отправлен в логгер-бот: generated_images/image_20250815_225741_трахает_резиновую_вагину.png
+2025-08-15 22:58:10,792 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-15 22:58:11,975 - configs.logger_config - INFO - 🌐 Промпт переведен: 'лоли, трахает резиновую вагину, без трусиков' -> 'Loli, fucks rubber vagina, without panties'
+2025-08-15 22:58:11,975 - configs.logger_config - INFO - 🚀 ЗАПУСК ПАРАЛЛЕЛЬНОЙ ГЕНЕРАЦИИ И МОНИТОРИНГА
+2025-08-15 22:58:11,976 - configs.logger_config - INFO - 🚀 Запуск мониторинга прогресса
+2025-08-15 22:58:11,976 - configs.logger_config - INFO - 📤 Отправка запроса на генерацию: http://127.0.0.1:7860/sdapi/v1/txt2img
+2025-08-15 22:58:13,156 - configs.logger_config - INFO - ✅ Генерация началась!
+2025-08-15 22:58:13,276 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-15 22:58:14,424 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-15 22:58:15,576 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-15 22:58:16,731 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-15 22:58:17,863 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-15 22:58:19,022 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-15 22:58:20,271 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-15 22:58:21,481 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-15 22:58:22,680 - configs.logger_config - INFO - 📊 Прогресс обновлен: 4.3%
+2025-08-15 22:58:23,885 - configs.logger_config - INFO - 📊 Прогресс обновлен: 7.7%
+2025-08-15 22:58:25,095 - configs.logger_config - INFO - 📊 Прогресс обновлен: 7.7%
+2025-08-15 22:58:26,338 - configs.logger_config - INFO - 📊 Прогресс обновлен: 11.0%
+2025-08-15 22:58:27,548 - configs.logger_config - INFO - 📊 Прогресс обновлен: 11.0%
+2025-08-15 22:58:28,765 - configs.logger_config - INFO - 📊 Прогресс обновлен: 14.3%
+2025-08-15 22:58:29,970 - configs.logger_config - INFO - 📊 Прогресс обновлен: 17.7%
+2025-08-15 22:58:31,175 - configs.logger_config - INFO - 📊 Прогресс обновлен: 17.7%
+2025-08-15 22:58:32,399 - configs.logger_config - INFO - 📊 Прогресс обновлен: 21.0%
+2025-08-15 22:58:33,597 - configs.logger_config - INFO - 📊 Прогресс обновлен: 21.0%
+2025-08-15 22:58:34,864 - configs.logger_config - INFO - 📊 Прогресс обновлен: 24.3%
+2025-08-15 22:58:36,123 - configs.logger_config - INFO - 📊 Прогресс обновлен: 27.7%
+2025-08-15 22:58:37,341 - configs.logger_config - INFO - 📊 Прогресс обновлен: 27.7%
+2025-08-15 22:58:38,591 - configs.logger_config - INFO - 📊 Прогресс обновлен: 31.0%
+2025-08-15 22:58:39,819 - configs.logger_config - INFO - 📊 Прогресс обновлен: 34.3%
+2025-08-15 22:58:41,085 - configs.logger_config - INFO - 📊 Прогресс обновлен: 34.3%
+2025-08-15 22:58:42,291 - configs.logger_config - INFO - 📊 Прогресс обновлен: 34.3%
+2025-08-15 22:58:43,467 - configs.logger_config - INFO - 📊 Прогресс обновлен: 37.7%
+2025-08-15 22:58:44,662 - configs.logger_config - INFO - 📊 Прогресс обновлен: 41.0%
+2025-08-15 22:58:45,885 - configs.logger_config - INFO - 📊 Прогресс обновлен: 44.3%
+2025-08-15 22:58:47,202 - configs.logger_config - INFO - 📊 Прогресс обновлен: 44.3%
+2025-08-15 22:58:48,452 - configs.logger_config - INFO - 📊 Прогресс обновлен: 47.7%
+2025-08-15 22:58:49,659 - configs.logger_config - INFO - 📊 Прогресс обновлен: 51.0%
+2025-08-15 22:58:50,933 - configs.logger_config - INFO - 📊 Прогресс обновлен: 51.0%
+2025-08-15 22:58:52,179 - configs.logger_config - INFO - 📊 Прогресс обновлен: 54.3%
+2025-08-15 22:58:53,440 - configs.logger_config - INFO - 📊 Прогресс обновлен: 54.3%
+2025-08-15 22:58:54,638 - configs.logger_config - INFO - 📊 Прогресс обновлен: 57.7%
+2025-08-15 22:58:55,846 - configs.logger_config - INFO - 📊 Прогресс обновлен: 61.0%
+2025-08-15 22:58:57,117 - configs.logger_config - INFO - 📊 Прогресс обновлен: 61.0%
+2025-08-15 22:58:58,331 - configs.logger_config - INFO - 📊 Прогресс обновлен: 64.3%
+2025-08-15 22:58:59,569 - configs.logger_config - INFO - 📊 Прогресс обновлен: 67.7%
+2025-08-15 22:59:00,860 - configs.logger_config - INFO - 📊 Прогресс обновлен: 67.7%
+2025-08-15 22:59:02,073 - configs.logger_config - INFO - 📊 Прогресс обновлен: 67.7%
+2025-08-15 22:59:03,254 - configs.logger_config - INFO - 📊 Прогресс обновлен: 71.0%
+2025-08-15 22:59:04,445 - configs.logger_config - INFO - 📊 Прогресс обновлен: 74.3%
+2025-08-15 22:59:05,629 - configs.logger_config - INFO - 📊 Прогресс обновлен: 77.7%
+2025-08-15 22:59:08,016 - configs.logger_config - INFO - 📊 Прогресс обновлен: 81.0%
+2025-08-15 22:59:09,197 - configs.logger_config - INFO - 📊 Прогресс обновлен: 81.0%
+2025-08-15 22:59:10,420 - configs.logger_config - INFO - 📊 Прогресс обновлен: 84.3%
+2025-08-15 22:59:11,627 - configs.logger_config - INFO - 📊 Прогресс обновлен: 87.7%
+2025-08-15 22:59:14,052 - configs.logger_config - INFO - 📊 Прогресс обновлен: 91.0%
+2025-08-15 22:59:15,304 - configs.logger_config - INFO - 📊 Прогресс обновлен: 94.3%
+2025-08-15 22:59:17,749 - configs.logger_config - INFO - 📊 Прогресс обновлен: 97.7%
+2025-08-15 22:59:36,202 - configs.logger_config - INFO - 📊 Прогресс обновлен: 97.7%
+2025-08-15 23:00:18,975 - configs.logger_config - INFO - 📊 Прогресс обновлен: 97.7%
+2025-08-15 23:00:21,536 - configs.logger_config - INFO - 📥 Получен ответ: 200
+2025-08-15 23:00:21,539 - configs.logger_config - INFO - 🛑 Мониторинг прогресса остановлен
+2025-08-15 23:00:22,846 - configs.logger_config - INFO - ✅ ИЗОБРАЖЕНИЕ УСПЕШНО СГЕНЕРИРОВАНО И ОТПРАВЛЕНО
+2025-08-15 23:00:24,169 - configs.logger_config - INFO - Лог с фото отправлен в логгер-бот: generated_images/image_20250815_230021_лоли_трахает_резиновую_вагину_без_трусиков.png
+2025-08-15 23:00:53,724 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-15 23:00:55,017 - configs.logger_config - INFO - 🌐 Промпт переведен: 'парень, трахает резиновую вагину, без трусиков, анал' -> 'guy fucks a rubber vagina, without panties, anal'
+2025-08-15 23:00:55,018 - configs.logger_config - INFO - 🚀 ЗАПУСК ПАРАЛЛЕЛЬНОЙ ГЕНЕРАЦИИ И МОНИТОРИНГА
+2025-08-15 23:00:55,018 - configs.logger_config - INFO - 🚀 Запуск мониторинга прогресса
+2025-08-15 23:00:55,018 - configs.logger_config - INFO - 📤 Отправка запроса на генерацию: http://127.0.0.1:7860/sdapi/v1/txt2img
+2025-08-15 23:00:56,244 - configs.logger_config - INFO - ✅ Генерация началась!
+2025-08-15 23:00:56,392 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-15 23:00:57,540 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-15 23:00:58,719 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-15 23:00:59,872 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-15 23:01:01,103 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-15 23:01:02,308 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-15 23:01:03,615 - configs.logger_config - INFO - 📊 Прогресс обновлен: 4.3%
+2025-08-15 23:01:04,923 - configs.logger_config - INFO - 📊 Прогресс обновлен: 7.7%
+2025-08-15 23:01:06,238 - configs.logger_config - INFO - 📊 Прогресс обновлен: 7.7%
+2025-08-15 23:01:07,437 - configs.logger_config - INFO - 📊 Прогресс обновлен: 11.0%
+2025-08-15 23:01:08,645 - configs.logger_config - INFO - 📊 Прогресс обновлен: 14.3%
+2025-08-15 23:01:09,868 - configs.logger_config - INFO - 📊 Прогресс обновлен: 14.3%
+2025-08-15 23:01:11,151 - configs.logger_config - INFO - 📊 Прогресс обновлен: 17.7%
+2025-08-15 23:01:12,385 - configs.logger_config - INFO - 📊 Прогресс обновлен: 21.0%
+2025-08-15 23:01:13,591 - configs.logger_config - INFO - 📊 Прогресс обновлен: 21.0%
+2025-08-15 23:01:14,841 - configs.logger_config - INFO - 📊 Прогресс обновлен: 24.3%
+2025-08-15 23:01:16,186 - configs.logger_config - INFO - 📊 Прогресс обновлен: 27.7%
+2025-08-15 23:01:17,419 - configs.logger_config - INFO - 📊 Прогресс обновлен: 27.7%
+2025-08-15 23:01:18,626 - configs.logger_config - INFO - 📊 Прогресс обновлен: 31.0%
+2025-08-15 23:01:19,847 - configs.logger_config - INFO - 📊 Прогресс обновлен: 34.3%
+2025-08-15 23:01:21,037 - configs.logger_config - INFO - 📊 Прогресс обновлен: 34.3%
+2025-08-15 23:01:22,234 - configs.logger_config - INFO - 📊 Прогресс обновлен: 34.3%
+2025-08-15 23:01:23,449 - configs.logger_config - INFO - 📊 Прогресс обновлен: 41.0%
+2025-08-15 23:01:24,637 - configs.logger_config - INFO - 📊 Прогресс обновлен: 41.0%
+2025-08-15 23:01:25,835 - configs.logger_config - INFO - 📊 Прогресс обновлен: 44.3%
+2025-08-15 23:01:27,005 - configs.logger_config - INFO - 📊 Прогресс обновлен: 44.3%
+2025-08-15 23:01:28,212 - configs.logger_config - INFO - 📊 Прогресс обновлен: 47.7%
+2025-08-15 23:01:29,404 - configs.logger_config - INFO - 📊 Прогресс обновлен: 51.0%
+2025-08-15 23:01:30,621 - configs.logger_config - INFO - 📊 Прогресс обновлен: 51.0%
+2025-08-15 23:01:31,812 - configs.logger_config - INFO - 📊 Прогресс обновлен: 54.3%
+2025-08-15 23:01:33,013 - configs.logger_config - INFO - 📊 Прогресс обновлен: 54.3%
+2025-08-15 23:01:34,247 - configs.logger_config - INFO - 📊 Прогресс обновлен: 57.7%
+2025-08-15 23:01:35,438 - configs.logger_config - INFO - 📊 Прогресс обновлен: 61.0%
+2025-08-15 23:01:36,717 - configs.logger_config - INFO - 📊 Прогресс обновлен: 61.0%
+2025-08-15 23:01:37,915 - configs.logger_config - INFO - 📊 Прогресс обновлен: 64.3%
+2025-08-15 23:01:39,112 - configs.logger_config - INFO - 📊 Прогресс обновлен: 67.7%
+2025-08-15 23:01:40,320 - configs.logger_config - INFO - 📊 Прогресс обновлен: 67.7%
+2025-08-15 23:01:41,614 - configs.logger_config - INFO - 📊 Прогресс обновлен: 67.7%
+2025-08-15 23:01:42,812 - configs.logger_config - INFO - 📊 Прогресс обновлен: 74.3%
+2025-08-15 23:01:45,227 - configs.logger_config - INFO - 📊 Прогресс обновлен: 77.7%
+2025-08-15 23:01:47,690 - configs.logger_config - INFO - 📊 Прогресс обновлен: 81.0%
+2025-08-15 23:01:48,980 - configs.logger_config - INFO - 📊 Прогресс обновлен: 84.3%
+2025-08-15 23:01:50,192 - configs.logger_config - INFO - 📊 Прогресс обновлен: 84.3%
+2025-08-15 23:01:51,394 - configs.logger_config - INFO - 📊 Прогресс обновлен: 87.7%
+2025-08-15 23:01:52,589 - configs.logger_config - INFO - 📊 Прогресс обновлен: 91.0%
+2025-08-15 23:01:54,956 - configs.logger_config - INFO - 📊 Прогресс обновлен: 94.3%
+2025-08-15 23:01:56,163 - configs.logger_config - INFO - 📊 Прогресс обновлен: 97.7%
+2025-08-15 23:02:20,093 - configs.logger_config - INFO - 📊 Прогресс обновлен: 97.7%
+2025-08-15 23:02:26,134 - configs.logger_config - INFO - 📥 Получен ответ: 200
+2025-08-15 23:02:26,136 - configs.logger_config - INFO - 🛑 Мониторинг прогресса остановлен
+2025-08-15 23:02:27,854 - configs.logger_config - INFO - ✅ ИЗОБРАЖЕНИЕ УСПЕШНО СГЕНЕРИРОВАНО И ОТПРАВЛЕНО
+2025-08-15 23:02:31,538 - configs.logger_config - INFO - Лог с фото отправлен в логгер-бот: generated_images/image_20250815_230226_парень_трахает_резиновую_вагину_без_трусиков_ан.png
+2025-08-15 23:02:50,477 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-15 23:02:51,712 - configs.logger_config - INFO - 🌐 Промпт переведен: 'трахает резиновую вагину, без трусиков, анал' -> 'Fucks rubber vagina, without panties, anal'
+2025-08-15 23:02:51,714 - configs.logger_config - INFO - 🚀 ЗАПУСК ПАРАЛЛЕЛЬНОЙ ГЕНЕРАЦИИ И МОНИТОРИНГА
+2025-08-15 23:02:51,714 - configs.logger_config - INFO - 🚀 Запуск мониторинга прогресса
+2025-08-15 23:02:51,715 - configs.logger_config - INFO - 📤 Отправка запроса на генерацию: http://127.0.0.1:7860/sdapi/v1/txt2img
+2025-08-15 23:02:52,885 - configs.logger_config - INFO - ✅ Генерация началась!
+2025-08-15 23:02:53,020 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-15 23:02:54,220 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-15 23:02:55,359 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-15 23:02:56,516 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-15 23:02:57,681 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-15 23:02:58,943 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-15 23:03:00,142 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-15 23:03:01,375 - configs.logger_config - INFO - 📊 Прогресс обновлен: 4.3%
+2025-08-15 23:03:03,004 - configs.logger_config - INFO - 📊 Прогресс обновлен: 7.7%
+2025-08-15 23:03:04,326 - configs.logger_config - INFO - 📊 Прогресс обновлен: 11.0%
+2025-08-15 23:03:05,521 - configs.logger_config - INFO - 📊 Прогресс обновлен: 11.0%
+2025-08-15 23:03:06,701 - configs.logger_config - INFO - 📊 Прогресс обновлен: 14.3%
+2025-08-15 23:03:07,914 - configs.logger_config - INFO - 📊 Прогресс обновлен: 14.3%
+2025-08-15 23:03:09,115 - configs.logger_config - INFO - 📊 Прогресс обновлен: 17.7%
+2025-08-15 23:03:10,308 - configs.logger_config - INFO - 📊 Прогресс обновлен: 21.0%
+2025-08-15 23:03:11,509 - configs.logger_config - INFO - 📊 Прогресс обновлен: 21.0%
+2025-08-15 23:03:12,697 - configs.logger_config - INFO - 📊 Прогресс обновлен: 24.3%
+2025-08-15 23:03:13,894 - configs.logger_config - INFO - 📊 Прогресс обновлен: 27.7%
+2025-08-15 23:03:15,093 - configs.logger_config - INFO - 📊 Прогресс обновлен: 27.7%
+2025-08-15 23:03:16,312 - configs.logger_config - INFO - 📊 Прогресс обновлен: 31.0%
+2025-08-15 23:03:17,517 - configs.logger_config - INFO - 📊 Прогресс обновлен: 31.0%
+2025-08-15 23:03:18,726 - configs.logger_config - INFO - 📊 Прогресс обновлен: 34.3%
+2025-08-15 23:03:19,934 - configs.logger_config - INFO - 📊 Прогресс обновлен: 34.3%
+2025-08-15 23:03:21,113 - configs.logger_config - INFO - 📊 Прогресс обновлен: 37.7%
+2025-08-15 23:03:22,305 - configs.logger_config - INFO - 📊 Прогресс обновлен: 41.0%
+2025-08-15 23:03:24,049 - configs.logger_config - INFO - 📊 Прогресс обновлен: 41.0%
+2025-08-15 23:03:25,241 - configs.logger_config - INFO - 📊 Прогресс обновлен: 44.3%
+2025-08-15 23:03:26,463 - configs.logger_config - INFO - 📊 Прогресс обновлен: 47.7%
+2025-08-15 23:03:27,654 - configs.logger_config - INFO - 📊 Прогресс обновлен: 51.0%
+2025-08-15 23:03:28,899 - configs.logger_config - INFO - 📊 Прогресс обновлен: 51.0%
+2025-08-15 23:03:30,209 - configs.logger_config - INFO - 📊 Прогресс обновлен: 54.3%
+2025-08-15 23:03:31,378 - configs.logger_config - INFO - 📊 Прогресс обновлен: 54.3%
+2025-08-15 23:03:32,562 - configs.logger_config - INFO - 📊 Прогресс обновлен: 57.7%
+2025-08-15 23:03:33,744 - configs.logger_config - INFO - 📊 Прогресс обновлен: 61.0%
+2025-08-15 23:03:34,934 - configs.logger_config - INFO - 📊 Прогресс обновлен: 61.0%
+2025-08-15 23:03:36,109 - configs.logger_config - INFO - 📊 Прогресс обновлен: 64.3%
+2025-08-15 23:03:37,284 - configs.logger_config - INFO - 📊 Прогресс обновлен: 67.7%
+2025-08-15 23:03:38,546 - configs.logger_config - INFO - 📊 Прогресс обновлен: 67.7%
+2025-08-15 23:03:41,007 - configs.logger_config - INFO - 📊 Прогресс обновлен: 71.0%
+2025-08-15 23:03:42,204 - configs.logger_config - INFO - 📊 Прогресс обновлен: 74.3%
+2025-08-15 23:03:43,395 - configs.logger_config - INFO - 📊 Прогресс обновлен: 77.7%
+2025-08-15 23:03:44,784 - configs.logger_config - INFO - 📊 Прогресс обновлен: 77.7%
+2025-08-15 23:03:46,025 - configs.logger_config - INFO - 📊 Прогресс обновлен: 81.0%
+2025-08-15 23:03:47,257 - configs.logger_config - INFO - 📊 Прогресс обновлен: 84.3%
+2025-08-15 23:03:49,653 - configs.logger_config - INFO - 📊 Прогресс обновлен: 87.7%
+2025-08-15 23:03:50,872 - configs.logger_config - INFO - 📊 Прогресс обновлен: 91.0%
+2025-08-15 23:03:53,371 - configs.logger_config - INFO - 📊 Прогресс обновлен: 94.3%
+2025-08-15 23:03:54,567 - configs.logger_config - INFO - 📊 Прогресс обновлен: 97.7%
+2025-08-15 23:04:16,550 - configs.logger_config - INFO - 📊 Прогресс обновлен: 97.7%
+2025-08-15 23:04:24,169 - configs.logger_config - INFO - 📥 Получен ответ: 200
+2025-08-15 23:04:24,170 - configs.logger_config - INFO - 🛑 Мониторинг прогресса остановлен
+2025-08-15 23:04:25,210 - configs.logger_config - INFO - ✅ ИЗОБРАЖЕНИЕ УСПЕШНО СГЕНЕРИРОВАНО И ОТПРАВЛЕНО
+2025-08-15 23:04:26,547 - configs.logger_config - INFO - Лог с фото отправлен в логгер-бот: generated_images/image_20250815_230424_трахает_резиновую_вагину_без_трусиков_анал.png
+2025-08-16 00:12:54,055 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-08-16 00:12:54,057 - configs.logger_config - INFO - 📁 Загружено 3 активных пользователей
+2025-08-16 00:12:54,079 - configs.logger_config - INFO - Запуск Telegram бота для WebUI...
+2025-08-16 00:12:54,847 - configs.logger_config - INFO - 💾 Сохранено 4 активных пользователей
+2025-08-16 00:12:54,848 - configs.logger_config - INFO - 👤 Пользователь 2099431642 добавлен в список активных
+2025-08-16 00:12:55,201 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-16 00:12:57,672 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-16 00:13:09,891 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-16 00:13:12,366 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-16 18:00:45,766 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-08-16 18:00:45,769 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-08-16 18:00:45,789 - configs.logger_config - INFO - Запуск Telegram бота для WebUI...
+2025-08-16 18:00:46,894 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-16 18:00:49,299 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-16 18:00:51,615 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 12:58:28,062 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-08-17 12:58:28,064 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-08-17 12:58:28,086 - configs.logger_config - INFO - Запуск Telegram бота для WebUI...
+2025-08-17 12:58:29,176 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 12:58:31,489 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 12:58:41,804 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 12:58:44,285 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 12:59:05,287 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 12:59:19,197 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 12:59:19,650 - configs.logger_config - INFO - 🚀 ЗАПУСК ПАРАЛЛЕЛЬНОЙ ГЕНЕРАЦИИ И МОНИТОРИНГА
+2025-08-17 12:59:19,651 - configs.logger_config - INFO - 🚀 Запуск мониторинга прогресса
+2025-08-17 12:59:19,652 - configs.logger_config - INFO - 📤 Отправка запроса на генерацию: http://127.0.0.1:7860/sdapi/v1/txt2img
+2025-08-17 13:01:19,493 - configs.logger_config - INFO - 📥 Получен ответ: 200
+2025-08-17 13:01:21,274 - configs.logger_config - INFO - ✅ ИЗОБРАЖЕНИЕ УСПЕШНО СГЕНЕРИРОВАНО И ОТПРАВЛЕНО
+2025-08-17 13:01:22,628 - configs.logger_config - INFO - Лог с фото отправлен в логгер-бот: generated_images/image_20250817_130119_femBoy.png
+2025-08-17 13:01:25,840 - asyncio - ERROR - Task exception was never retrieved
+future: <Task finished name='Task-35' coro=<GenerationEngine.monitor_progress_task() done, defined at C:\Users\mcgaw\Desktop\bot\configs\generation_engine.py:265> exception=BadRequest('Message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message')>
+Traceback (most recent call last):
+  File "C:\Users\mcgaw\Desktop\bot\configs\generation_engine.py", line 320, in monitor_progress_task
+    await status_message.edit_text("🎨 Инициализация генерации...")
+  File "C:\Users\mcgaw\AppData\Local\Programs\Python\Python310\lib\site-packages\telegram\_message.py", line 3904, in edit_text
+    return await self.get_bot().edit_message_text(
+  File "C:\Users\mcgaw\AppData\Local\Programs\Python\Python310\lib\site-packages\telegram\ext\_extbot.py", line 1723, in edit_message_text
+    return await super().edit_message_text(
+  File "C:\Users\mcgaw\AppData\Local\Programs\Python\Python310\lib\site-packages\telegram\_bot.py", line 4294, in edit_message_text
+    return await self._send_message(
+  File "C:\Users\mcgaw\AppData\Local\Programs\Python\Python310\lib\site-packages\telegram\ext\_extbot.py", line 630, in _send_message
+    result = await super()._send_message(
+  File "C:\Users\mcgaw\AppData\Local\Programs\Python\Python310\lib\site-packages\telegram\_bot.py", line 810, in _send_message
+    result = await self._post(
+  File "C:\Users\mcgaw\AppData\Local\Programs\Python\Python310\lib\site-packages\telegram\_bot.py", line 698, in _post
+    return await self._do_post(
+  File "C:\Users\mcgaw\AppData\Local\Programs\Python\Python310\lib\site-packages\telegram\ext\_extbot.py", line 370, in _do_post
+    return await super()._do_post(
+  File "C:\Users\mcgaw\AppData\Local\Programs\Python\Python310\lib\site-packages\telegram\_bot.py", line 727, in _do_post
+    result = await request.post(
+  File "C:\Users\mcgaw\AppData\Local\Programs\Python\Python310\lib\site-packages\telegram\request\_baserequest.py", line 197, in post
+    result = await self._request_wrapper(
+  File "C:\Users\mcgaw\AppData\Local\Programs\Python\Python310\lib\site-packages\telegram\request\_baserequest.py", line 374, in _request_wrapper
+    raise exception
+telegram.error.BadRequest: Message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+2025-08-17 13:03:15,692 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 13:03:16,730 - configs.logger_config - INFO - 🌐 Промпт переведен: '2 человека, 1парень, в одежде, обои, смотрит в экран, длинные волосы, детализирован фон, много деталей, белые волосы,  2 парень голубоглазый, стоит в далеко, радуется, одетый' -> '2 people, 1 part, in clothes, wallpapers, looks at the screen, long hair, the background is detailed, many details, white hair, 2 blue -eyed guy, it is far away, rejoices, dressed'
+2025-08-17 13:03:16,731 - configs.logger_config - INFO - 🚀 ЗАПУСК ПАРАЛЛЕЛЬНОЙ ГЕНЕРАЦИИ И МОНИТОРИНГА
+2025-08-17 13:03:16,731 - configs.logger_config - INFO - 🚀 Запуск мониторинга прогресса
+2025-08-17 13:03:16,731 - configs.logger_config - INFO - 📤 Отправка запроса на генерацию: http://127.0.0.1:7860/sdapi/v1/txt2img
+2025-08-17 13:03:17,886 - configs.logger_config - INFO - ✅ Генерация началась!
+2025-08-17 13:03:18,006 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-17 13:03:26,178 - configs.logger_config - INFO - 📊 Прогресс обновлен: 4.3%
+2025-08-17 13:03:27,376 - configs.logger_config - INFO - 📊 Прогресс обновлен: 7.7%
+2025-08-17 13:03:28,618 - configs.logger_config - INFO - 📊 Прогресс обновлен: 11.0%
+2025-08-17 13:03:29,813 - configs.logger_config - INFO - 📊 Прогресс обновлен: 14.3%
+2025-08-17 13:03:32,203 - configs.logger_config - INFO - 📊 Прогресс обновлен: 17.7%
+2025-08-17 13:03:34,662 - configs.logger_config - INFO - 📊 Прогресс обновлен: 21.0%
+2025-08-17 13:03:37,103 - configs.logger_config - INFO - 📊 Прогресс обновлен: 24.3%
+2025-08-17 13:03:38,307 - configs.logger_config - INFO - 📊 Прогресс обновлен: 27.7%
+2025-08-17 13:03:40,761 - configs.logger_config - INFO - 📊 Прогресс обновлен: 31.0%
+2025-08-17 13:03:41,965 - configs.logger_config - INFO - 📊 Прогресс обновлен: 34.3%
+2025-08-17 13:03:44,387 - configs.logger_config - INFO - 📊 Прогресс обновлен: 37.7%
+2025-08-17 13:03:45,637 - configs.logger_config - INFO - 📊 Прогресс обновлен: 41.0%
+2025-08-17 13:03:48,225 - configs.logger_config - INFO - 📊 Прогресс обновлен: 44.3%
+2025-08-17 13:03:49,435 - configs.logger_config - INFO - 📊 Прогресс обновлен: 47.7%
+2025-08-17 13:03:51,812 - configs.logger_config - INFO - 📊 Прогресс обновлен: 51.0%
+2025-08-17 13:03:53,012 - configs.logger_config - INFO - 📊 Прогресс обновлен: 54.3%
+2025-08-17 13:03:55,420 - configs.logger_config - INFO - 📊 Прогресс обновлен: 57.7%
+2025-08-17 13:03:56,622 - configs.logger_config - INFO - 📊 Прогресс обновлен: 61.0%
+2025-08-17 13:03:59,049 - configs.logger_config - INFO - 📊 Прогресс обновлен: 64.3%
+2025-08-17 13:04:00,287 - configs.logger_config - INFO - 📊 Прогресс обновлен: 67.7%
+2025-08-17 13:04:02,661 - configs.logger_config - INFO - 📊 Прогресс обновлен: 71.0%
+2025-08-17 13:04:03,830 - configs.logger_config - INFO - 📊 Прогресс обновлен: 74.3%
+2025-08-17 13:04:06,219 - configs.logger_config - INFO - 📊 Прогресс обновлен: 77.7%
+2025-08-17 13:04:07,479 - configs.logger_config - INFO - 📊 Прогресс обновлен: 81.0%
+2025-08-17 13:04:09,954 - configs.logger_config - INFO - 📊 Прогресс обновлен: 84.3%
+2025-08-17 13:04:11,136 - configs.logger_config - INFO - 📊 Прогресс обновлен: 87.7%
+2025-08-17 13:04:13,489 - configs.logger_config - INFO - 📊 Прогресс обновлен: 91.0%
+2025-08-17 13:04:14,689 - configs.logger_config - INFO - 📊 Прогресс обновлен: 94.3%
+2025-08-17 13:04:17,041 - configs.logger_config - INFO - 📊 Прогресс обновлен: 97.7%
+2025-08-17 13:04:46,679 - configs.logger_config - INFO - 📥 Получен ответ: 200
+2025-08-17 13:04:46,680 - configs.logger_config - INFO - 🛑 Мониторинг прогресса остановлен
+2025-08-17 13:04:48,272 - configs.logger_config - INFO - ✅ ИЗОБРАЖЕНИЕ УСПЕШНО СГЕНЕРИРОВАНО И ОТПРАВЛЕНО
+2025-08-17 13:04:50,126 - configs.logger_config - INFO - Лог с фото отправлен в логгер-бот: generated_images/image_20250817_130446_2_человека_1парень_в_одежде_обои_смотрит_в_экр.png
+2025-08-17 13:05:58,037 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 13:05:58,425 - configs.logger_config - INFO - 🚀 ЗАПУСК ПАРАЛЛЕЛЬНОЙ ГЕНЕРАЦИИ И МОНИТОРИНГА
+2025-08-17 13:05:58,425 - configs.logger_config - INFO - 🚀 Запуск мониторинга прогресса
+2025-08-17 13:05:58,425 - configs.logger_config - INFO - 📤 Отправка запроса на генерацию: http://127.0.0.1:7860/sdapi/v1/txt2img
+2025-08-17 13:05:59,573 - configs.logger_config - INFO - ✅ Генерация началась!
+2025-08-17 13:05:59,718 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-17 13:06:05,706 - configs.logger_config - INFO - 📊 Прогресс обновлен: 4.3%
+2025-08-17 13:06:06,883 - configs.logger_config - INFO - 📊 Прогресс обновлен: 7.7%
+2025-08-17 13:06:09,251 - configs.logger_config - INFO - 📊 Прогресс обновлен: 11.0%
+2025-08-17 13:06:10,431 - configs.logger_config - INFO - 📊 Прогресс обновлен: 14.3%
+2025-08-17 13:06:12,823 - configs.logger_config - INFO - 📊 Прогресс обновлен: 17.7%
+2025-08-17 13:06:14,025 - configs.logger_config - INFO - 📊 Прогресс обновлен: 21.0%
+2025-08-17 13:06:16,422 - configs.logger_config - INFO - 📊 Прогресс обновлен: 24.3%
+2025-08-17 13:06:17,593 - configs.logger_config - INFO - 📊 Прогресс обновлен: 27.7%
+2025-08-17 13:06:18,813 - configs.logger_config - INFO - 📊 Прогресс обновлен: 31.0%
+2025-08-17 13:06:21,178 - configs.logger_config - INFO - 📊 Прогресс обновлен: 34.3%
+2025-08-17 13:06:23,601 - configs.logger_config - INFO - 📊 Прогресс обновлен: 37.7%
+2025-08-17 13:06:24,813 - configs.logger_config - INFO - 📊 Прогресс обновлен: 41.0%
+2025-08-17 13:06:26,075 - configs.logger_config - INFO - 📊 Прогресс обновлен: 44.3%
+2025-08-17 13:06:28,570 - configs.logger_config - INFO - 📊 Прогресс обновлен: 47.7%
+2025-08-17 13:06:29,774 - configs.logger_config - INFO - 📊 Прогресс обновлен: 51.0%
+2025-08-17 13:06:32,165 - configs.logger_config - INFO - 📊 Прогресс обновлен: 54.3%
+2025-08-17 13:06:33,360 - configs.logger_config - INFO - 📊 Прогресс обновлен: 57.7%
+2025-08-17 13:06:35,769 - configs.logger_config - INFO - 📊 Прогресс обновлен: 61.0%
+2025-08-17 13:06:36,948 - configs.logger_config - INFO - 📊 Прогресс обновлен: 64.3%
+2025-08-17 13:06:39,397 - configs.logger_config - INFO - 📊 Прогресс обновлен: 67.7%
+2025-08-17 13:06:41,886 - configs.logger_config - INFO - 📊 Прогресс обновлен: 71.0%
+2025-08-17 13:06:43,086 - configs.logger_config - INFO - 📊 Прогресс обновлен: 74.3%
+2025-08-17 13:06:44,292 - configs.logger_config - INFO - 📊 Прогресс обновлен: 77.7%
+2025-08-17 13:06:46,654 - configs.logger_config - INFO - 📊 Прогресс обновлен: 81.0%
+2025-08-17 13:06:47,834 - configs.logger_config - INFO - 📊 Прогресс обновлен: 84.3%
+2025-08-17 13:06:50,212 - configs.logger_config - INFO - 📊 Прогресс обновлен: 87.7%
+2025-08-17 13:06:51,438 - configs.logger_config - INFO - 📊 Прогресс обновлен: 91.0%
+2025-08-17 13:06:55,279 - configs.logger_config - INFO - 📊 Прогресс обновлен: 94.3%
+2025-08-17 13:06:56,463 - configs.logger_config - INFO - 📊 Прогресс обновлен: 97.7%
+2025-08-17 13:07:26,463 - configs.logger_config - INFO - 📊 Прогресс обновлен: 100.0%
+2025-08-17 13:07:26,581 - configs.logger_config - INFO - 🎉 Генерация завершена!
+2025-08-17 13:07:27,055 - configs.logger_config - INFO - 📥 Получен ответ: 200
+2025-08-17 13:07:28,796 - configs.logger_config - INFO - ✅ ИЗОБРАЖЕНИЕ УСПЕШНО СГЕНЕРИРОВАНО И ОТПРАВЛЕНО
+2025-08-17 13:07:30,586 - configs.logger_config - INFO - Лог с фото отправлен в логгер-бот: generated_images/image_20250817_130727_2_people_1guy__in_clothes_wallpaper_long_hair.png
+2025-08-17 13:09:29,980 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 13:09:30,372 - configs.logger_config - INFO - 🚀 ЗАПУСК ПАРАЛЛЕЛЬНОЙ ГЕНЕРАЦИИ И МОНИТОРИНГА
+2025-08-17 13:09:30,373 - configs.logger_config - INFO - 🚀 Запуск мониторинга прогресса
+2025-08-17 13:09:30,373 - configs.logger_config - INFO - 📤 Отправка запроса на генерацию: http://127.0.0.1:7860/sdapi/v1/txt2img
+2025-08-17 13:09:31,518 - configs.logger_config - INFO - ✅ Генерация началась!
+2025-08-17 13:09:31,637 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-17 13:09:38,693 - configs.logger_config - INFO - 📊 Прогресс обновлен: 4.3%
+2025-08-17 13:09:39,881 - configs.logger_config - INFO - 📊 Прогресс обновлен: 7.7%
+2025-08-17 13:09:42,337 - configs.logger_config - INFO - 📊 Прогресс обновлен: 11.0%
+2025-08-17 13:09:43,510 - configs.logger_config - INFO - 📊 Прогресс обновлен: 14.3%
+2025-08-17 13:09:45,904 - configs.logger_config - INFO - 📊 Прогресс обновлен: 17.7%
+2025-08-17 13:09:47,089 - configs.logger_config - INFO - 📊 Прогресс обновлен: 21.0%
+2025-08-17 13:09:49,470 - configs.logger_config - INFO - 📊 Прогресс обновлен: 24.3%
+2025-08-17 13:09:51,849 - configs.logger_config - INFO - 📊 Прогресс обновлен: 27.7%
+2025-08-17 13:09:54,287 - configs.logger_config - INFO - 📊 Прогресс обновлен: 31.0%
+2025-08-17 13:09:55,473 - configs.logger_config - INFO - 📊 Прогресс обновлен: 34.3%
+2025-08-17 13:09:57,862 - configs.logger_config - INFO - 📊 Прогресс обновлен: 37.7%
+2025-08-17 13:09:59,090 - configs.logger_config - INFO - 📊 Прогресс обновлен: 41.0%
+2025-08-17 13:10:01,561 - configs.logger_config - INFO - 📊 Прогресс обновлен: 44.3%
+2025-08-17 13:10:02,761 - configs.logger_config - INFO - 📊 Прогресс обновлен: 47.7%
+2025-08-17 13:10:05,109 - configs.logger_config - INFO - 📊 Прогресс обновлен: 51.0%
+2025-08-17 13:10:06,323 - configs.logger_config - INFO - 📊 Прогресс обновлен: 54.3%
+2025-08-17 13:10:08,724 - configs.logger_config - INFO - 📊 Прогресс обновлен: 57.7%
+2025-08-17 13:10:09,917 - configs.logger_config - INFO - 📊 Прогресс обновлен: 61.0%
+2025-08-17 13:10:11,115 - configs.logger_config - INFO - 📊 Прогресс обновлен: 64.3%
+2025-08-17 13:10:13,539 - configs.logger_config - INFO - 📊 Прогресс обновлен: 67.7%
+2025-08-17 13:10:16,004 - configs.logger_config - INFO - 📊 Прогресс обновлен: 71.0%
+2025-08-17 13:10:17,273 - configs.logger_config - INFO - 📊 Прогресс обновлен: 74.3%
+2025-08-17 13:10:18,508 - configs.logger_config - INFO - 📊 Прогресс обновлен: 77.7%
+2025-08-17 13:10:20,888 - configs.logger_config - INFO - 📊 Прогресс обновлен: 81.0%
+2025-08-17 13:10:22,083 - configs.logger_config - INFO - 📊 Прогресс обновлен: 84.3%
+2025-08-17 13:10:24,495 - configs.logger_config - INFO - 📊 Прогресс обновлен: 87.7%
+2025-08-17 13:10:25,684 - configs.logger_config - INFO - 📊 Прогресс обновлен: 91.0%
+2025-08-17 13:10:28,057 - configs.logger_config - INFO - 📊 Прогресс обновлен: 94.3%
+2025-08-17 13:10:30,544 - configs.logger_config - INFO - 📊 Прогресс обновлен: 97.7%
+2025-08-17 13:10:57,357 - configs.logger_config - INFO - 📥 Получен ответ: 200
+2025-08-17 13:10:57,359 - configs.logger_config - INFO - 🛑 Мониторинг прогресса остановлен
+2025-08-17 13:10:58,766 - configs.logger_config - INFO - ✅ ИЗОБРАЖЕНИЕ УСПЕШНО СГЕНЕРИРОВАНО И ОТПРАВЛЕНО
+2025-08-17 13:11:00,092 - configs.logger_config - INFO - Лог с фото отправлен в логгер-бот: generated_images/image_20250817_131057_2_people_1boy_dressed_long_hair_lots_of_detail.png
+2025-08-17 13:11:37,184 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 13:11:37,573 - configs.logger_config - INFO - 🚀 ЗАПУСК ПАРАЛЛЕЛЬНОЙ ГЕНЕРАЦИИ И МОНИТОРИНГА
+2025-08-17 13:11:37,573 - configs.logger_config - INFO - 🚀 Запуск мониторинга прогресса
+2025-08-17 13:11:37,573 - configs.logger_config - INFO - 📤 Отправка запроса на генерацию: http://127.0.0.1:7860/sdapi/v1/txt2img
+2025-08-17 13:11:38,732 - configs.logger_config - INFO - ✅ Генерация началась!
+2025-08-17 13:11:38,863 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-17 13:11:44,895 - configs.logger_config - INFO - 📊 Прогресс обновлен: 4.3%
+2025-08-17 13:11:46,079 - configs.logger_config - INFO - 📊 Прогресс обновлен: 7.7%
+2025-08-17 13:11:48,468 - configs.logger_config - INFO - 📊 Прогресс обновлен: 11.0%
+2025-08-17 13:11:49,664 - configs.logger_config - INFO - 📊 Прогресс обновлен: 14.3%
+2025-08-17 13:11:52,173 - configs.logger_config - INFO - 📊 Прогресс обновлен: 17.7%
+2025-08-17 13:11:53,360 - configs.logger_config - INFO - 📊 Прогресс обновлен: 21.0%
+2025-08-17 13:11:56,942 - configs.logger_config - INFO - 📊 Прогресс обновлен: 24.3%
+2025-08-17 13:11:59,374 - configs.logger_config - INFO - 📊 Прогресс обновлен: 27.7%
+2025-08-17 13:12:00,570 - configs.logger_config - INFO - 📊 Прогресс обновлен: 31.0%
+2025-08-17 13:12:01,774 - configs.logger_config - INFO - 📊 Прогресс обновлен: 34.3%
+2025-08-17 13:12:04,166 - configs.logger_config - INFO - 📊 Прогресс обновлен: 37.7%
+2025-08-17 13:12:05,359 - configs.logger_config - INFO - 📊 Прогресс обновлен: 41.0%
+2025-08-17 13:12:07,754 - configs.logger_config - INFO - 📊 Прогресс обновлен: 44.3%
+2025-08-17 13:12:09,003 - configs.logger_config - INFO - 📊 Прогресс обновлен: 47.7%
+2025-08-17 13:12:11,363 - configs.logger_config - INFO - 📊 Прогресс обновлен: 51.0%
+2025-08-17 13:12:13,744 - configs.logger_config - INFO - 📊 Прогресс обновлен: 54.3%
+2025-08-17 13:12:14,934 - configs.logger_config - INFO - 📊 Прогресс обновлен: 57.7%
+2025-08-17 13:12:17,322 - configs.logger_config - INFO - 📊 Прогресс обновлен: 61.0%
+2025-08-17 13:12:18,509 - configs.logger_config - INFO - 📊 Прогресс обновлен: 64.3%
+2025-08-17 13:12:20,889 - configs.logger_config - INFO - 📊 Прогресс обновлен: 67.7%
+2025-08-17 13:12:23,314 - configs.logger_config - INFO - 📊 Прогресс обновлен: 71.0%
+2025-08-17 13:12:24,617 - configs.logger_config - INFO - 📊 Прогресс обновлен: 74.3%
+2025-08-17 13:12:25,806 - configs.logger_config - INFO - 📊 Прогресс обновлен: 77.7%
+2025-08-17 13:12:28,183 - configs.logger_config - INFO - 📊 Прогресс обновлен: 81.0%
+2025-08-17 13:12:29,416 - configs.logger_config - INFO - 📊 Прогресс обновлен: 84.3%
+2025-08-17 13:12:31,890 - configs.logger_config - INFO - 📊 Прогресс обновлен: 87.7%
+2025-08-17 13:12:34,278 - configs.logger_config - INFO - 📊 Прогресс обновлен: 91.0%
+2025-08-17 13:12:35,496 - configs.logger_config - INFO - 📊 Прогресс обновлен: 94.3%
+2025-08-17 13:12:37,925 - configs.logger_config - INFO - 📊 Прогресс обновлен: 97.7%
+2025-08-17 13:13:06,733 - configs.logger_config - INFO - 📊 Прогресс обновлен: 100.0%
+2025-08-17 13:13:06,863 - configs.logger_config - INFO - 🎉 Генерация завершена!
+2025-08-17 13:13:07,387 - configs.logger_config - INFO - 📥 Получен ответ: 200
+2025-08-17 13:13:08,718 - configs.logger_config - INFO - ✅ ИЗОБРАЖЕНИЕ УСПЕШНО СГЕНЕРИРОВАНО И ОТПРАВЛЕНО
+2025-08-17 13:13:10,071 - configs.logger_config - INFO - Лог с фото отправлен в логгер-бот: generated_images/image_20250817_131307_2_people_1_guy_long_hair_lots_of_details_2_guy.png
+2025-08-17 13:13:13,488 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 13:13:45,102 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 13:13:45,535 - configs.logger_config - INFO - 🚀 ЗАПУСК ПАРАЛЛЕЛЬНОЙ ГЕНЕРАЦИИ И МОНИТОРИНГА
+2025-08-17 13:13:45,536 - configs.logger_config - INFO - 🚀 Запуск мониторинга прогресса
+2025-08-17 13:13:45,536 - configs.logger_config - INFO - 📤 Отправка запроса на генерацию: http://127.0.0.1:7860/sdapi/v1/txt2img
+2025-08-17 13:13:46,721 - configs.logger_config - INFO - ✅ Генерация началась!
+2025-08-17 13:13:46,895 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-17 13:13:55,175 - configs.logger_config - INFO - 📊 Прогресс обновлен: 4.3%
+2025-08-17 13:13:56,387 - configs.logger_config - INFO - 📊 Прогресс обновлен: 7.7%
+2025-08-17 13:13:57,607 - configs.logger_config - INFO - 📊 Прогресс обновлен: 11.0%
+2025-08-17 13:14:00,063 - configs.logger_config - INFO - 📊 Прогресс обновлен: 14.3%
+2025-08-17 13:14:01,269 - configs.logger_config - INFO - 📊 Прогресс обновлен: 17.7%
+2025-08-17 13:14:03,685 - configs.logger_config - INFO - 📊 Прогресс обновлен: 21.0%
+2025-08-17 13:14:04,906 - configs.logger_config - INFO - 📊 Прогресс обновлен: 24.3%
+2025-08-17 13:14:07,310 - configs.logger_config - INFO - 📊 Прогресс обновлен: 27.7%
+2025-08-17 13:14:08,516 - configs.logger_config - INFO - 📊 Прогресс обновлен: 31.0%
+2025-08-17 13:14:11,036 - configs.logger_config - INFO - 📊 Прогресс обновлен: 34.3%
+2025-08-17 13:14:13,456 - configs.logger_config - INFO - 📊 Прогресс обновлен: 37.7%
+2025-08-17 13:14:14,648 - configs.logger_config - INFO - 📊 Прогресс обновлен: 41.0%
+2025-08-17 13:14:17,048 - configs.logger_config - INFO - 📊 Прогресс обновлен: 44.3%
+2025-08-17 13:14:19,403 - configs.logger_config - INFO - 📊 Прогресс обновлен: 47.7%
+2025-08-17 13:14:21,839 - configs.logger_config - INFO - 📊 Прогресс обновлен: 51.0%
+2025-08-17 13:14:23,060 - configs.logger_config - INFO - 📊 Прогресс обновлен: 54.3%
+2025-08-17 13:14:25,539 - configs.logger_config - INFO - 📊 Прогресс обновлен: 57.7%
+2025-08-17 13:14:26,763 - configs.logger_config - INFO - 📊 Прогресс обновлен: 61.0%
+2025-08-17 13:14:28,007 - configs.logger_config - INFO - 📊 Прогресс обновлен: 64.3%
+2025-08-17 13:14:30,446 - configs.logger_config - INFO - 📊 Прогресс обновлен: 67.7%
+2025-08-17 13:14:32,869 - configs.logger_config - INFO - 📊 Прогресс обновлен: 71.0%
+2025-08-17 13:14:34,056 - configs.logger_config - INFO - 📊 Прогресс обновлен: 74.3%
+2025-08-17 13:14:35,240 - configs.logger_config - INFO - 📊 Прогресс обновлен: 77.7%
+2025-08-17 13:14:37,623 - configs.logger_config - INFO - 📊 Прогресс обновлен: 81.0%
+2025-08-17 13:14:38,806 - configs.logger_config - INFO - 📊 Прогресс обновлен: 84.3%
+2025-08-17 13:14:41,213 - configs.logger_config - INFO - 📊 Прогресс обновлен: 87.7%
+2025-08-17 13:14:42,405 - configs.logger_config - INFO - 📊 Прогресс обновлен: 91.0%
+2025-08-17 13:14:44,796 - configs.logger_config - INFO - 📊 Прогресс обновлен: 94.3%
+2025-08-17 13:14:47,187 - configs.logger_config - INFO - 📊 Прогресс обновлен: 97.7%
+2025-08-17 13:15:32,517 - configs.logger_config - INFO - 📥 Получен ответ: 200
+2025-08-17 13:15:32,518 - configs.logger_config - INFO - 🛑 Мониторинг прогресса остановлен
+2025-08-17 13:15:33,696 - configs.logger_config - INFO - ✅ ИЗОБРАЖЕНИЕ УСПЕШНО СГЕНЕРИРОВАНО И ОТПРАВЛЕНО
+2025-08-17 13:15:35,129 - configs.logger_config - INFO - Лог с фото отправлен в логгер-бот: generated_images/image_20250817_131532_1_guy_long_hair_lots_of_details_2_guys_standing.png
+2025-08-17 13:15:43,534 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 13:15:43,938 - configs.logger_config - INFO - 🚀 ЗАПУСК ПАРАЛЛЕЛЬНОЙ ГЕНЕРАЦИИ И МОНИТОРИНГА
+2025-08-17 13:15:43,939 - configs.logger_config - INFO - 🚀 Запуск мониторинга прогресса
+2025-08-17 13:15:43,939 - configs.logger_config - INFO - 📤 Отправка запроса на генерацию: http://127.0.0.1:7860/sdapi/v1/txt2img
+2025-08-17 13:15:43,977 - configs.logger_config - INFO - ✅ Генерация началась!
+2025-08-17 13:15:44,111 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-17 13:15:53,534 - configs.logger_config - INFO - 📊 Прогресс обновлен: 4.3%
+2025-08-17 13:15:54,795 - configs.logger_config - INFO - 📊 Прогресс обновлен: 7.7%
+2025-08-17 13:15:57,185 - configs.logger_config - INFO - 📊 Прогресс обновлен: 11.0%
+2025-08-17 13:15:58,373 - configs.logger_config - INFO - 📊 Прогресс обновлен: 14.3%
+2025-08-17 13:16:00,783 - configs.logger_config - INFO - 📊 Прогресс обновлен: 17.7%
+2025-08-17 13:16:01,985 - configs.logger_config - INFO - 📊 Прогресс обновлен: 21.0%
+2025-08-17 13:16:04,404 - configs.logger_config - INFO - 📊 Прогресс обновлен: 24.3%
+2025-08-17 13:16:06,794 - configs.logger_config - INFO - 📊 Прогресс обновлен: 27.7%
+2025-08-17 13:16:07,985 - configs.logger_config - INFO - 📊 Прогресс обновлен: 31.0%
+2025-08-17 13:16:10,367 - configs.logger_config - INFO - 📊 Прогресс обновлен: 34.3%
+2025-08-17 13:16:12,773 - configs.logger_config - INFO - 📊 Прогресс обновлен: 37.7%
+2025-08-17 13:16:13,965 - configs.logger_config - INFO - 📊 Прогресс обновлен: 41.0%
+2025-08-17 13:16:15,164 - configs.logger_config - INFO - 📊 Прогресс обновлен: 44.3%
+2025-08-17 13:16:17,590 - configs.logger_config - INFO - 📊 Прогресс обновлен: 47.7%
+2025-08-17 13:16:20,053 - configs.logger_config - INFO - 📊 Прогресс обновлен: 51.0%
+2025-08-17 13:16:21,253 - configs.logger_config - INFO - 📊 Прогресс обновлен: 54.3%
+2025-08-17 13:16:23,646 - configs.logger_config - INFO - 📊 Прогресс обновлен: 57.7%
+2025-08-17 13:16:24,881 - configs.logger_config - INFO - 📊 Прогресс обновлен: 61.0%
+2025-08-17 13:16:27,292 - configs.logger_config - INFO - 📊 Прогресс обновлен: 64.3%
+2025-08-17 13:16:28,472 - configs.logger_config - INFO - 📊 Прогресс обновлен: 67.7%
+2025-08-17 13:16:32,049 - configs.logger_config - INFO - 📊 Прогресс обновлен: 71.0%
+2025-08-17 13:16:33,246 - configs.logger_config - INFO - 📊 Прогресс обновлен: 74.3%
+2025-08-17 13:16:34,409 - configs.logger_config - INFO - 📊 Прогресс обновлен: 77.7%
+2025-08-17 13:16:36,852 - configs.logger_config - INFO - 📊 Прогресс обновлен: 81.0%
+2025-08-17 13:16:38,044 - configs.logger_config - INFO - 📊 Прогресс обновлен: 84.3%
+2025-08-17 13:16:40,464 - configs.logger_config - INFO - 📊 Прогресс обновлен: 87.7%
+2025-08-17 13:16:41,648 - configs.logger_config - INFO - 📊 Прогресс обновлен: 91.0%
+2025-08-17 13:16:44,130 - configs.logger_config - INFO - 📊 Прогресс обновлен: 94.3%
+2025-08-17 13:16:45,320 - configs.logger_config - INFO - 📊 Прогресс обновлен: 97.7%
+2025-08-17 13:17:12,926 - configs.logger_config - INFO - 📥 Получен ответ: 200
+2025-08-17 13:17:12,927 - configs.logger_config - INFO - 🛑 Мониторинг прогресса остановлен
+2025-08-17 13:17:14,432 - configs.logger_config - INFO - ✅ ИЗОБРАЖЕНИЕ УСПЕШНО СГЕНЕРИРОВАНО И ОТПРАВЛЕНО
+2025-08-17 13:17:16,191 - configs.logger_config - INFO - Лог с фото отправлен в логгер-бот: generated_images/image_20250817_131712_1_guy_long_hair_lots_of_details_2_guys_standing.png
+2025-08-17 13:17:37,033 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 13:17:37,475 - configs.logger_config - INFO - 🚀 ЗАПУСК ПАРАЛЛЕЛЬНОЙ ГЕНЕРАЦИИ И МОНИТОРИНГА
+2025-08-17 13:17:37,476 - configs.logger_config - INFO - 🚀 Запуск мониторинга прогресса
+2025-08-17 13:17:37,476 - configs.logger_config - INFO - 📤 Отправка запроса на генерацию: http://127.0.0.1:7860/sdapi/v1/txt2img
+2025-08-17 13:17:38,665 - configs.logger_config - INFO - ✅ Генерация началась!
+2025-08-17 13:17:38,839 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-17 13:17:45,863 - configs.logger_config - INFO - 📊 Прогресс обновлен: 4.3%
+2025-08-17 13:17:47,113 - configs.logger_config - INFO - 📊 Прогресс обновлен: 7.7%
+2025-08-17 13:17:48,385 - configs.logger_config - INFO - 📊 Прогресс обновлен: 11.0%
+2025-08-17 13:17:50,816 - configs.logger_config - INFO - 📊 Прогресс обновлен: 14.3%
+2025-08-17 13:17:52,121 - configs.logger_config - INFO - 📊 Прогресс обновлен: 17.7%
+2025-08-17 13:17:54,522 - configs.logger_config - INFO - 📊 Прогресс обновлен: 21.0%
+2025-08-17 13:17:55,700 - configs.logger_config - INFO - 📊 Прогресс обновлен: 24.3%
+2025-08-17 13:17:58,132 - configs.logger_config - INFO - 📊 Прогресс обновлен: 27.7%
+2025-08-17 13:17:59,325 - configs.logger_config - INFO - 📊 Прогресс обновлен: 31.0%
+2025-08-17 13:18:01,693 - configs.logger_config - INFO - 📊 Прогресс обновлен: 34.3%
+2025-08-17 13:18:04,052 - configs.logger_config - INFO - 📊 Прогресс обновлен: 37.7%
+2025-08-17 13:18:05,224 - configs.logger_config - INFO - 📊 Прогресс обновлен: 41.0%
+2025-08-17 13:18:06,410 - configs.logger_config - INFO - 📊 Прогресс обновлен: 44.3%
+2025-08-17 13:18:08,786 - configs.logger_config - INFO - 📊 Прогресс обновлен: 47.7%
+2025-08-17 13:18:09,973 - configs.logger_config - INFO - 📊 Прогресс обновлен: 51.0%
+2025-08-17 13:18:12,346 - configs.logger_config - INFO - 📊 Прогресс обновлен: 54.3%
+2025-08-17 13:18:14,709 - configs.logger_config - INFO - 📊 Прогресс обновлен: 57.7%
+2025-08-17 13:18:15,905 - configs.logger_config - INFO - 📊 Прогресс обновлен: 61.0%
+2025-08-17 13:18:18,295 - configs.logger_config - INFO - 📊 Прогресс обновлен: 64.3%
+2025-08-17 13:18:19,481 - configs.logger_config - INFO - 📊 Прогресс обновлен: 67.7%
+2025-08-17 13:18:21,867 - configs.logger_config - INFO - 📊 Прогресс обновлен: 71.0%
+2025-08-17 13:18:23,104 - configs.logger_config - INFO - 📊 Прогресс обновлен: 74.3%
+2025-08-17 13:18:25,640 - configs.logger_config - INFO - 📊 Прогресс обновлен: 77.7%
+2025-08-17 13:18:26,827 - configs.logger_config - INFO - 📊 Прогресс обновлен: 81.0%
+2025-08-17 13:18:29,230 - configs.logger_config - INFO - 📊 Прогресс обновлен: 84.3%
+2025-08-17 13:18:30,434 - configs.logger_config - INFO - 📊 Прогресс обновлен: 87.7%
+2025-08-17 13:18:32,897 - configs.logger_config - INFO - 📊 Прогресс обновлен: 91.0%
+2025-08-17 13:18:34,087 - configs.logger_config - INFO - 📊 Прогресс обновлен: 94.3%
+2025-08-17 13:18:36,440 - configs.logger_config - INFO - 📊 Прогресс обновлен: 97.7%
+2025-08-17 13:19:01,505 - configs.logger_config - INFO - 📥 Получен ответ: 200
+2025-08-17 13:19:01,508 - configs.logger_config - INFO - 🛑 Мониторинг прогресса остановлен
+2025-08-17 13:19:02,556 - configs.logger_config - INFO - ✅ ИЗОБРАЖЕНИЕ УСПЕШНО СГЕНЕРИРОВАНО И ОТПРАВЛЕНО
+2025-08-17 13:19:03,729 - configs.logger_config - INFO - Лог с фото отправлен в логгер-бот: generated_images/image_20250817_131901_anime_style_2Boy.png
+2025-08-17 13:19:38,287 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 13:19:38,682 - configs.logger_config - INFO - 🚀 ЗАПУСК ПАРАЛЛЕЛЬНОЙ ГЕНЕРАЦИИ И МОНИТОРИНГА
+2025-08-17 13:19:38,683 - configs.logger_config - INFO - 🚀 Запуск мониторинга прогресса
+2025-08-17 13:19:38,683 - configs.logger_config - INFO - 📤 Отправка запроса на генерацию: http://127.0.0.1:7860/sdapi/v1/txt2img
+2025-08-17 13:19:39,841 - configs.logger_config - INFO - ✅ Генерация началась!
+2025-08-17 13:19:39,992 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-17 13:19:45,802 - configs.logger_config - INFO - 📊 Прогресс обновлен: 4.3%
+2025-08-17 13:19:47,004 - configs.logger_config - INFO - 📊 Прогресс обновлен: 7.7%
+2025-08-17 13:19:49,382 - configs.logger_config - INFO - 📊 Прогресс обновлен: 11.0%
+2025-08-17 13:19:50,761 - configs.logger_config - INFO - 📊 Прогресс обновлен: 14.3%
+2025-08-17 13:19:51,958 - configs.logger_config - INFO - 📊 Прогресс обновлен: 17.7%
+2025-08-17 13:19:54,355 - configs.logger_config - INFO - 📊 Прогресс обновлен: 21.0%
+2025-08-17 13:19:55,551 - configs.logger_config - INFO - 📊 Прогресс обновлен: 24.3%
+2025-08-17 13:19:57,945 - configs.logger_config - INFO - 📊 Прогресс обновлен: 27.7%
+2025-08-17 13:19:59,164 - configs.logger_config - INFO - 📊 Прогресс обновлен: 31.0%
+2025-08-17 13:20:01,540 - configs.logger_config - INFO - 📊 Прогресс обновлен: 34.3%
+2025-08-17 13:20:03,923 - configs.logger_config - INFO - 📊 Прогресс обновлен: 37.7%
+2025-08-17 13:20:05,134 - configs.logger_config - INFO - 📊 Прогресс обновлен: 41.0%
+2025-08-17 13:20:06,309 - configs.logger_config - INFO - 📊 Прогресс обновлен: 44.3%
+2025-08-17 13:20:08,699 - configs.logger_config - INFO - 📊 Прогресс обновлен: 47.7%
+2025-08-17 13:20:11,084 - configs.logger_config - INFO - 📊 Прогресс обновлен: 51.0%
+2025-08-17 13:20:12,373 - configs.logger_config - INFO - 📊 Прогресс обновлен: 54.3%
+2025-08-17 13:20:14,804 - configs.logger_config - INFO - 📊 Прогресс обновлен: 57.7%
+2025-08-17 13:20:16,022 - configs.logger_config - INFO - 📊 Прогресс обновлен: 61.0%
+2025-08-17 13:20:17,254 - configs.logger_config - INFO - 📊 Прогресс обновлен: 64.3%
+2025-08-17 13:20:19,634 - configs.logger_config - INFO - 📊 Прогресс обновлен: 67.7%
+2025-08-17 13:20:21,992 - configs.logger_config - INFO - 📊 Прогресс обновлен: 71.0%
+2025-08-17 13:20:23,180 - configs.logger_config - INFO - 📊 Прогресс обновлен: 74.3%
+2025-08-17 13:20:25,574 - configs.logger_config - INFO - 📊 Прогресс обновлен: 77.7%
+2025-08-17 13:20:26,759 - configs.logger_config - INFO - 📊 Прогресс обновлен: 81.0%
+2025-08-17 13:20:29,204 - configs.logger_config - INFO - 📊 Прогресс обновлен: 84.3%
+2025-08-17 13:20:30,378 - configs.logger_config - INFO - 📊 Прогресс обновлен: 87.7%
+2025-08-17 13:20:32,757 - configs.logger_config - INFO - 📊 Прогресс обновлен: 91.0%
+2025-08-17 13:20:34,002 - configs.logger_config - INFO - 📊 Прогресс обновлен: 94.3%
+2025-08-17 13:20:36,421 - configs.logger_config - INFO - 📊 Прогресс обновлен: 97.7%
+2025-08-17 13:21:01,567 - configs.logger_config - INFO - 📥 Получен ответ: 200
+2025-08-17 13:21:01,568 - configs.logger_config - INFO - 🛑 Мониторинг прогресса остановлен
+2025-08-17 13:21:02,910 - configs.logger_config - INFO - ✅ ИЗОБРАЖЕНИЕ УСПЕШНО СГЕНЕРИРОВАНО И ОТПРАВЛЕНО
+2025-08-17 13:21:04,609 - configs.logger_config - INFO - Лог с фото отправлен в логгер-бот: generated_images/image_20250817_132101_Anime_style_2_boys_outdoors_lots_of_details_wa.png
+2025-08-17 13:23:08,487 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 13:23:08,894 - configs.logger_config - INFO - 🚀 ЗАПУСК ПАРАЛЛЕЛЬНОЙ ГЕНЕРАЦИИ И МОНИТОРИНГА
+2025-08-17 13:23:08,895 - configs.logger_config - INFO - 🚀 Запуск мониторинга прогресса
+2025-08-17 13:23:08,895 - configs.logger_config - INFO - 📤 Отправка запроса на генерацию: http://127.0.0.1:7860/sdapi/v1/txt2img
+2025-08-17 13:23:08,925 - configs.logger_config - INFO - ✅ Генерация началась!
+2025-08-17 13:23:09,042 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-17 13:23:17,205 - configs.logger_config - INFO - 📊 Прогресс обновлен: 4.3%
+2025-08-17 13:23:18,415 - configs.logger_config - INFO - 📊 Прогресс обновлен: 7.7%
+2025-08-17 13:23:19,712 - configs.logger_config - INFO - 📊 Прогресс обновлен: 11.0%
+2025-08-17 13:23:22,209 - configs.logger_config - INFO - 📊 Прогресс обновлен: 14.3%
+2025-08-17 13:23:23,410 - configs.logger_config - INFO - 📊 Прогресс обновлен: 17.7%
+2025-08-17 13:23:25,861 - configs.logger_config - INFO - 📊 Прогресс обновлен: 21.0%
+2025-08-17 13:23:27,057 - configs.logger_config - INFO - 📊 Прогресс обновлен: 24.3%
+2025-08-17 13:23:29,442 - configs.logger_config - INFO - 📊 Прогресс обновлен: 27.7%
+2025-08-17 13:23:30,740 - configs.logger_config - INFO - 📊 Прогресс обновлен: 31.0%
+2025-08-17 13:23:33,118 - configs.logger_config - INFO - 📊 Прогресс обновлен: 34.3%
+2025-08-17 13:23:35,503 - configs.logger_config - INFO - 📊 Прогресс обновлен: 37.7%
+2025-08-17 13:23:36,694 - configs.logger_config - INFO - 📊 Прогресс обновлен: 41.0%
+2025-08-17 13:23:37,933 - configs.logger_config - INFO - 📊 Прогресс обновлен: 44.3%
+2025-08-17 13:23:40,321 - configs.logger_config - INFO - 📊 Прогресс обновлен: 47.7%
+2025-08-17 13:23:41,517 - configs.logger_config - INFO - 📊 Прогресс обновлен: 51.0%
+2025-08-17 13:23:43,898 - configs.logger_config - INFO - 📊 Прогресс обновлен: 54.3%
+2025-08-17 13:23:45,094 - configs.logger_config - INFO - 📊 Прогресс обновлен: 57.7%
+2025-08-17 13:23:47,569 - configs.logger_config - INFO - 📊 Прогресс обновлен: 61.0%
+2025-08-17 13:23:48,756 - configs.logger_config - INFO - 📊 Прогресс обновлен: 64.3%
+2025-08-17 13:23:51,178 - configs.logger_config - INFO - 📊 Прогресс обновлен: 67.7%
+2025-08-17 13:23:53,658 - configs.logger_config - INFO - 📊 Прогресс обновлен: 71.0%
+2025-08-17 13:23:54,852 - configs.logger_config - INFO - 📊 Прогресс обновлен: 74.3%
+2025-08-17 13:23:56,034 - configs.logger_config - INFO - 📊 Прогресс обновлен: 77.7%
+2025-08-17 13:23:58,400 - configs.logger_config - INFO - 📊 Прогресс обновлен: 81.0%
+2025-08-17 13:24:00,993 - configs.logger_config - INFO - 📊 Прогресс обновлен: 84.3%
+2025-08-17 13:24:02,184 - configs.logger_config - INFO - 📊 Прогресс обновлен: 87.7%
+2025-08-17 13:24:03,370 - configs.logger_config - INFO - 📊 Прогресс обновлен: 91.0%
+2025-08-17 13:24:05,746 - configs.logger_config - INFO - 📊 Прогресс обновлен: 94.3%
+2025-08-17 13:24:06,918 - configs.logger_config - INFO - 📊 Прогресс обновлен: 97.7%
+2025-08-17 13:24:26,315 - configs.logger_config - INFO - 📊 Прогресс обновлен: 100.0%
+2025-08-17 13:24:26,432 - configs.logger_config - INFO - 🎉 Генерация завершена!
+2025-08-17 13:24:26,960 - configs.logger_config - INFO - 📥 Получен ответ: 200
+2025-08-17 13:24:28,521 - configs.logger_config - INFO - ✅ ИЗОБРАЖЕНИЕ УСПЕШНО СГЕНЕРИРОВАНО И ОТПРАВЛЕНО
+2025-08-17 13:24:30,375 - configs.logger_config - INFO - Лог с фото отправлен в логгер-бот: generated_images/image_20250817_132426_Two_boys_standing_on_the_street_in_a_futuristic_ci.png
+2025-08-17 13:25:28,219 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 13:25:28,629 - configs.logger_config - INFO - 🚀 ЗАПУСК ПАРАЛЛЕЛЬНОЙ ГЕНЕРАЦИИ И МОНИТОРИНГА
+2025-08-17 13:25:28,630 - configs.logger_config - INFO - 🚀 Запуск мониторинга прогресса
+2025-08-17 13:25:28,630 - configs.logger_config - INFO - 📤 Отправка запроса на генерацию: http://127.0.0.1:7860/sdapi/v1/txt2img
+2025-08-17 13:25:29,794 - configs.logger_config - INFO - ✅ Генерация началась!
+2025-08-17 13:25:29,914 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-17 13:25:35,719 - configs.logger_config - INFO - 📊 Прогресс обновлен: 4.3%
+2025-08-17 13:25:36,923 - configs.logger_config - INFO - 📊 Прогресс обновлен: 7.7%
+2025-08-17 13:25:39,312 - configs.logger_config - INFO - 📊 Прогресс обновлен: 11.0%
+2025-08-17 13:25:40,536 - configs.logger_config - INFO - 📊 Прогресс обновлен: 14.3%
+2025-08-17 13:25:42,938 - configs.logger_config - INFO - 📊 Прогресс обновлен: 17.7%
+2025-08-17 13:25:44,133 - configs.logger_config - INFO - 📊 Прогресс обновлен: 21.0%
+2025-08-17 13:25:46,573 - configs.logger_config - INFO - 📊 Прогресс обновлен: 24.3%
+2025-08-17 13:25:47,795 - configs.logger_config - INFO - 📊 Прогресс обновлен: 27.7%
+2025-08-17 13:25:50,241 - configs.logger_config - INFO - 📊 Прогресс обновлен: 31.0%
+2025-08-17 13:25:51,483 - configs.logger_config - INFO - 📊 Прогресс обновлен: 34.3%
+2025-08-17 13:25:53,933 - configs.logger_config - INFO - 📊 Прогресс обновлен: 37.7%
+2025-08-17 13:25:55,224 - configs.logger_config - INFO - 📊 Прогресс обновлен: 41.0%
+2025-08-17 13:25:57,614 - configs.logger_config - INFO - 📊 Прогресс обновлен: 44.3%
+2025-08-17 13:25:58,842 - configs.logger_config - INFO - 📊 Прогресс обновлен: 47.7%
+2025-08-17 13:26:01,216 - configs.logger_config - INFO - 📊 Прогресс обновлен: 51.0%
+2025-08-17 13:26:02,395 - configs.logger_config - INFO - 📊 Прогресс обновлен: 54.3%
+2025-08-17 13:26:04,742 - configs.logger_config - INFO - 📊 Прогресс обновлен: 57.7%
+2025-08-17 13:26:05,984 - configs.logger_config - INFO - 📊 Прогресс обновлен: 61.0%
+2025-08-17 13:26:08,391 - configs.logger_config - INFO - 📊 Прогресс обновлен: 64.3%
+2025-08-17 13:26:09,590 - configs.logger_config - INFO - 📊 Прогресс обновлен: 67.7%
+2025-08-17 13:26:13,145 - configs.logger_config - INFO - 📊 Прогресс обновлен: 74.3%
+2025-08-17 13:26:15,604 - configs.logger_config - INFO - 📊 Прогресс обновлен: 77.7%
+2025-08-17 13:26:18,008 - configs.logger_config - INFO - 📊 Прогресс обновлен: 81.0%
+2025-08-17 13:26:19,226 - configs.logger_config - INFO - 📊 Прогресс обновлен: 84.3%
+2025-08-17 13:26:21,868 - configs.logger_config - INFO - 📊 Прогресс обновлен: 87.7%
+2025-08-17 13:26:23,054 - configs.logger_config - INFO - 📊 Прогресс обновлен: 91.0%
+2025-08-17 13:26:25,424 - configs.logger_config - INFO - 📊 Прогресс обновлен: 94.3%
+2025-08-17 13:26:26,623 - configs.logger_config - INFO - 📊 Прогресс обновлен: 97.7%
+2025-08-17 13:26:47,181 - configs.logger_config - INFO - 📥 Получен ответ: 200
+2025-08-17 13:26:47,182 - configs.logger_config - INFO - 🛑 Мониторинг прогресса остановлен
+2025-08-17 13:26:48,773 - configs.logger_config - INFO - ✅ ИЗОБРАЖЕНИЕ УСПЕШНО СГЕНЕРИРОВАНО И ОТПРАВЛЕНО
+2025-08-17 13:26:54,089 - configs.logger_config - ERROR - Ошибка отправки лога с фото: Timed out
+2025-08-17 13:26:54,424 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 13:28:16,097 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 13:28:16,498 - configs.logger_config - INFO - 🚀 ЗАПУСК ПАРАЛЛЕЛЬНОЙ ГЕНЕРАЦИИ И МОНИТОРИНГА
+2025-08-17 13:28:16,498 - configs.logger_config - INFO - 🚀 Запуск мониторинга прогресса
+2025-08-17 13:28:16,499 - configs.logger_config - INFO - 📤 Отправка запроса на генерацию: http://127.0.0.1:7860/sdapi/v1/txt2img
+2025-08-17 13:28:17,633 - configs.logger_config - INFO - ✅ Генерация началась!
+2025-08-17 13:28:17,751 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-17 13:28:23,763 - configs.logger_config - INFO - 📊 Прогресс обновлен: 4.3%
+2025-08-17 13:28:25,076 - configs.logger_config - INFO - 📊 Прогресс обновлен: 7.7%
+2025-08-17 13:28:26,380 - configs.logger_config - INFO - 📊 Прогресс обновлен: 11.0%
+2025-08-17 13:28:28,781 - configs.logger_config - INFO - 📊 Прогресс обновлен: 14.3%
+2025-08-17 13:28:30,065 - configs.logger_config - INFO - 📊 Прогресс обновлен: 17.7%
+2025-08-17 13:28:32,490 - configs.logger_config - INFO - 📊 Прогресс обновлен: 21.0%
+2025-08-17 13:28:33,692 - configs.logger_config - INFO - 📊 Прогресс обновлен: 24.3%
+2025-08-17 13:28:36,071 - configs.logger_config - INFO - 📊 Прогресс обновлен: 27.7%
+2025-08-17 13:28:37,275 - configs.logger_config - INFO - 📊 Прогресс обновлен: 31.0%
+2025-08-17 13:28:39,662 - configs.logger_config - INFO - 📊 Прогресс обновлен: 34.3%
+2025-08-17 13:28:42,052 - configs.logger_config - INFO - 📊 Прогресс обновлен: 37.7%
+2025-08-17 13:28:43,247 - configs.logger_config - INFO - 📊 Прогресс обновлен: 41.0%
+2025-08-17 13:28:44,446 - configs.logger_config - INFO - 📊 Прогресс обновлен: 44.3%
+2025-08-17 13:28:46,883 - configs.logger_config - INFO - 📊 Прогресс обновлен: 47.7%
+2025-08-17 13:28:48,086 - configs.logger_config - INFO - 📊 Прогресс обновлен: 51.0%
+2025-08-17 13:28:50,467 - configs.logger_config - INFO - 📊 Прогресс обновлен: 54.3%
+2025-08-17 13:28:51,685 - configs.logger_config - INFO - 📊 Прогресс обновлен: 57.7%
+2025-08-17 13:28:54,106 - configs.logger_config - INFO - 📊 Прогресс обновлен: 61.0%
+2025-08-17 13:28:55,291 - configs.logger_config - INFO - 📊 Прогресс обновлен: 64.3%
+2025-08-17 13:28:57,742 - configs.logger_config - INFO - 📊 Прогресс обновлен: 67.7%
+2025-08-17 13:29:00,345 - configs.logger_config - INFO - 📊 Прогресс обновлен: 71.0%
+2025-08-17 13:29:01,537 - configs.logger_config - INFO - 📊 Прогресс обновлен: 74.3%
+2025-08-17 13:29:02,745 - configs.logger_config - INFO - 📊 Прогресс обновлен: 77.7%
+2025-08-17 13:29:05,132 - configs.logger_config - INFO - 📊 Прогресс обновлен: 81.0%
+2025-08-17 13:29:07,517 - configs.logger_config - INFO - 📊 Прогресс обновлен: 84.3%
+2025-08-17 13:29:08,729 - configs.logger_config - INFO - 📊 Прогресс обновлен: 87.7%
+2025-08-17 13:29:11,133 - configs.logger_config - INFO - 📊 Прогресс обновлен: 91.0%
+2025-08-17 13:29:13,705 - configs.logger_config - INFO - 📊 Прогресс обновлен: 94.3%
+2025-08-17 13:29:14,902 - configs.logger_config - INFO - 📊 Прогресс обновлен: 97.7%
+2025-08-17 13:29:37,677 - configs.logger_config - INFO - 📥 Получен ответ: 200
+2025-08-17 13:29:37,678 - configs.logger_config - INFO - 🛑 Мониторинг прогресса остановлен
+2025-08-17 13:29:39,282 - configs.logger_config - INFO - ✅ ИЗОБРАЖЕНИЕ УСПЕШНО СГЕНЕРИРОВАНО И ОТПРАВЛЕНО
+2025-08-17 13:29:41,001 - configs.logger_config - INFO - Лог с фото отправлен в логгер-бот: generated_images/image_20250817_132937_2_little_boys_looking_at_us_you_can_see_faces_st.png
+2025-08-17 13:32:27,569 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 13:33:31,203 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 13:33:31,614 - configs.logger_config - INFO - 🚀 ЗАПУСК ПАРАЛЛЕЛЬНОЙ ГЕНЕРАЦИИ И МОНИТОРИНГА
+2025-08-17 13:33:31,615 - configs.logger_config - INFO - 🚀 Запуск мониторинга прогресса
+2025-08-17 13:33:31,615 - configs.logger_config - INFO - 📤 Отправка запроса на генерацию: http://127.0.0.1:7860/sdapi/v1/txt2img
+2025-08-17 13:33:32,779 - configs.logger_config - INFO - ✅ Генерация началась!
+2025-08-17 13:33:32,895 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-17 13:33:38,931 - configs.logger_config - INFO - 📊 Прогресс обновлен: 4.3%
+2025-08-17 13:33:40,131 - configs.logger_config - INFO - 📊 Прогресс обновлен: 7.7%
+2025-08-17 13:33:41,329 - configs.logger_config - INFO - 📊 Прогресс обновлен: 11.0%
+2025-08-17 13:33:43,706 - configs.logger_config - INFO - 📊 Прогресс обновлен: 14.3%
+2025-08-17 13:33:44,898 - configs.logger_config - INFO - 📊 Прогресс обновлен: 17.7%
+2025-08-17 13:33:47,278 - configs.logger_config - INFO - 📊 Прогресс обновлен: 21.0%
+2025-08-17 13:33:48,484 - configs.logger_config - INFO - 📊 Прогресс обновлен: 24.3%
+2025-08-17 13:33:50,907 - configs.logger_config - INFO - 📊 Прогресс обновлен: 27.7%
+2025-08-17 13:33:52,108 - configs.logger_config - INFO - 📊 Прогресс обновлен: 31.0%
+2025-08-17 13:33:54,524 - configs.logger_config - INFO - 📊 Прогресс обновлен: 34.3%
+2025-08-17 13:33:55,707 - configs.logger_config - INFO - 📊 Прогресс обновлен: 37.7%
+2025-08-17 13:33:58,093 - configs.logger_config - INFO - 📊 Прогресс обновлен: 41.0%
+2025-08-17 13:33:59,365 - configs.logger_config - INFO - 📊 Прогресс обновлен: 44.3%
+2025-08-17 13:34:01,787 - configs.logger_config - INFO - 📊 Прогресс обновлен: 47.7%
+2025-08-17 13:34:03,002 - configs.logger_config - INFO - 📊 Прогресс обновлен: 51.0%
+2025-08-17 13:34:04,191 - configs.logger_config - INFO - 📊 Прогресс обновлен: 54.3%
+2025-08-17 13:34:06,595 - configs.logger_config - INFO - 📊 Прогресс обновлен: 57.7%
+2025-08-17 13:34:09,039 - configs.logger_config - INFO - 📊 Прогресс обновлен: 61.0%
+2025-08-17 13:34:10,241 - configs.logger_config - INFO - 📊 Прогресс обновлен: 64.3%
+2025-08-17 13:34:12,706 - configs.logger_config - INFO - 📊 Прогресс обновлен: 67.7%
+2025-08-17 13:34:13,893 - configs.logger_config - INFO - 📊 Прогресс обновлен: 71.0%
+2025-08-17 13:34:16,273 - configs.logger_config - INFO - 📊 Прогресс обновлен: 74.3%
+2025-08-17 13:34:17,489 - configs.logger_config - INFO - 📊 Прогресс обновлен: 77.7%
+2025-08-17 13:34:19,864 - configs.logger_config - INFO - 📊 Прогресс обновлен: 81.0%
+2025-08-17 13:34:21,106 - configs.logger_config - INFO - 📊 Прогресс обновлен: 84.3%
+2025-08-17 13:34:23,542 - configs.logger_config - INFO - 📊 Прогресс обновлен: 87.7%
+2025-08-17 13:34:24,732 - configs.logger_config - INFO - 📊 Прогресс обновлен: 91.0%
+2025-08-17 13:34:27,092 - configs.logger_config - INFO - 📊 Прогресс обновлен: 94.3%
+2025-08-17 13:34:29,451 - configs.logger_config - INFO - 📊 Прогресс обновлен: 97.7%
+2025-08-17 13:35:05,265 - configs.logger_config - INFO - 📥 Получен ответ: 200
+2025-08-17 13:35:05,266 - configs.logger_config - INFO - 🛑 Мониторинг прогресса остановлен
+2025-08-17 13:35:06,259 - configs.logger_config - INFO - ✅ ИЗОБРАЖЕНИЕ УСПЕШНО СГЕНЕРИРОВАНО И ОТПРАВЛЕНО
+2025-08-17 13:35:07,662 - configs.logger_config - INFO - Лог с фото отправлен в логгер-бот: generated_images/image_20250817_133505_Osamu_Dazai_from_the_anime_The_Great_of_Stray_Dog.png
+2025-08-17 13:35:10,901 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 13:35:11,097 - configs.logger_config - INFO - 🚀 ЗАПУСК ПАРАЛЛЕЛЬНОЙ ГЕНЕРАЦИИ И МОНИТОРИНГА
+2025-08-17 13:35:11,097 - configs.logger_config - INFO - 🚀 Запуск мониторинга прогресса
+2025-08-17 13:35:11,097 - configs.logger_config - INFO - 📤 Отправка запроса на генерацию: http://127.0.0.1:7860/sdapi/v1/txt2img
+2025-08-17 13:35:12,271 - configs.logger_config - INFO - ✅ Генерация началась!
+2025-08-17 13:35:12,410 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-17 13:35:19,606 - configs.logger_config - INFO - 📊 Прогресс обновлен: 4.3%
+2025-08-17 13:35:20,815 - configs.logger_config - INFO - 📊 Прогресс обновлен: 7.7%
+2025-08-17 13:35:22,004 - configs.logger_config - INFO - 📊 Прогресс обновлен: 11.0%
+2025-08-17 13:35:24,401 - configs.logger_config - INFO - 📊 Прогресс обновлен: 14.3%
+2025-08-17 13:35:25,608 - configs.logger_config - INFO - 📊 Прогресс обновлен: 17.7%
+2025-08-17 13:35:27,986 - configs.logger_config - INFO - 📊 Прогресс обновлен: 21.0%
+2025-08-17 13:35:29,197 - configs.logger_config - INFO - 📊 Прогресс обновлен: 24.3%
+2025-08-17 13:35:31,578 - configs.logger_config - INFO - 📊 Прогресс обновлен: 27.7%
+2025-08-17 13:35:33,033 - configs.logger_config - INFO - 📊 Прогресс обновлен: 31.0%
+2025-08-17 13:35:35,491 - configs.logger_config - INFO - 📊 Прогресс обновлен: 34.3%
+2025-08-17 13:35:37,950 - configs.logger_config - INFO - 📊 Прогресс обновлен: 41.0%
+2025-08-17 13:35:40,374 - configs.logger_config - INFO - 📊 Прогресс обновлен: 44.3%
+2025-08-17 13:35:41,566 - configs.logger_config - INFO - 📊 Прогресс обновлен: 47.7%
+2025-08-17 13:35:44,033 - configs.logger_config - INFO - 📊 Прогресс обновлен: 51.0%
+2025-08-17 13:35:45,221 - configs.logger_config - INFO - 📊 Прогресс обновлен: 54.3%
+2025-08-17 13:35:47,682 - configs.logger_config - INFO - 📊 Прогресс обновлен: 57.7%
+2025-08-17 13:35:48,867 - configs.logger_config - INFO - 📊 Прогресс обновлен: 61.0%
+2025-08-17 13:35:51,249 - configs.logger_config - INFO - 📊 Прогресс обновлен: 64.3%
+2025-08-17 13:35:52,473 - configs.logger_config - INFO - 📊 Прогресс обновлен: 67.7%
+2025-08-17 13:35:56,244 - configs.logger_config - INFO - 📊 Прогресс обновлен: 74.3%
+2025-08-17 13:35:58,623 - configs.logger_config - INFO - 📊 Прогресс обновлен: 77.7%
+2025-08-17 13:35:59,824 - configs.logger_config - INFO - 📊 Прогресс обновлен: 81.0%
+2025-08-17 13:36:02,231 - configs.logger_config - INFO - 📊 Прогресс обновлен: 84.3%
+2025-08-17 13:36:03,454 - configs.logger_config - INFO - 📊 Прогресс обновлен: 87.7%
+2025-08-17 13:36:05,960 - configs.logger_config - INFO - 📊 Прогресс обновлен: 91.0%
+2025-08-17 13:36:07,148 - configs.logger_config - INFO - 📊 Прогресс обновлен: 94.3%
+2025-08-17 13:36:09,518 - configs.logger_config - INFO - 📊 Прогресс обновлен: 97.7%
+2025-08-17 13:36:34,452 - configs.logger_config - INFO - 📥 Получен ответ: 200
+2025-08-17 13:36:34,453 - configs.logger_config - INFO - 🛑 Мониторинг прогресса остановлен
+2025-08-17 13:36:35,902 - configs.logger_config - INFO - ✅ ИЗОБРАЖЕНИЕ УСПЕШНО СГЕНЕРИРОВАНО И ОТПРАВЛЕНО
+2025-08-17 13:36:38,844 - configs.logger_config - INFO - Лог с фото отправлен в логгер-бот: generated_images/image_20250817_133634_Anime_style_2_boys_looking_at_the_camera_you_ca.png
+2025-08-17 13:36:42,377 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 13:36:42,692 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 13:36:42,805 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 13:36:43,195 - configs.logger_config - INFO - 🚀 ЗАПУСК ПАРАЛЛЕЛЬНОЙ ГЕНЕРАЦИИ И МОНИТОРИНГА
+2025-08-17 13:36:43,195 - configs.logger_config - INFO - 🚀 Запуск мониторинга прогресса
+2025-08-17 13:36:43,195 - configs.logger_config - INFO - 📤 Отправка запроса на генерацию: http://127.0.0.1:7860/sdapi/v1/txt2img
+2025-08-17 13:36:44,460 - configs.logger_config - INFO - ✅ Генерация началась!
+2025-08-17 13:36:44,583 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-17 13:36:50,396 - configs.logger_config - INFO - 📊 Прогресс обновлен: 4.3%
+2025-08-17 13:36:51,584 - configs.logger_config - INFO - 📊 Прогресс обновлен: 7.7%
+2025-08-17 13:36:53,978 - configs.logger_config - INFO - 📊 Прогресс обновлен: 11.0%
+2025-08-17 13:36:56,460 - configs.logger_config - INFO - 📊 Прогресс обновлен: 14.3%
+2025-08-17 13:36:57,664 - configs.logger_config - INFO - 📊 Прогресс обновлен: 17.7%
+2025-08-17 13:37:00,106 - configs.logger_config - INFO - 📊 Прогресс обновлен: 21.0%
+2025-08-17 13:37:02,476 - configs.logger_config - INFO - 📊 Прогресс обновлен: 24.3%
+2025-08-17 13:37:03,676 - configs.logger_config - INFO - 📊 Прогресс обновлен: 27.7%
+2025-08-17 13:37:06,115 - configs.logger_config - INFO - 📊 Прогресс обновлен: 31.0%
+2025-08-17 13:37:07,332 - configs.logger_config - INFO - 📊 Прогресс обновлен: 34.3%
+2025-08-17 13:37:11,049 - configs.logger_config - INFO - 📊 Прогресс обновлен: 41.0%
+2025-08-17 13:37:13,438 - configs.logger_config - INFO - 📊 Прогресс обновлен: 44.3%
+2025-08-17 13:37:14,641 - configs.logger_config - INFO - 📊 Прогресс обновлен: 47.7%
+2025-08-17 13:37:16,999 - configs.logger_config - INFO - 📊 Прогресс обновлен: 51.0%
+2025-08-17 13:37:19,404 - configs.logger_config - INFO - 📊 Прогресс обновлен: 54.3%
+2025-08-17 13:37:20,602 - configs.logger_config - INFO - 📊 Прогресс обновлен: 57.7%
+2025-08-17 13:37:23,011 - configs.logger_config - INFO - 📊 Прогресс обновлен: 61.0%
+2025-08-17 13:37:24,290 - configs.logger_config - INFO - 📊 Прогресс обновлен: 64.3%
+2025-08-17 13:37:26,718 - configs.logger_config - INFO - 📊 Прогресс обновлен: 67.7%
+2025-08-17 13:37:29,093 - configs.logger_config - INFO - 📊 Прогресс обновлен: 71.0%
+2025-08-17 13:37:30,375 - configs.logger_config - INFO - 📊 Прогресс обновлен: 74.3%
+2025-08-17 13:37:31,571 - configs.logger_config - INFO - 📊 Прогресс обновлен: 77.7%
+2025-08-17 13:37:34,109 - configs.logger_config - INFO - 📊 Прогресс обновлен: 81.0%
+2025-08-17 13:37:35,303 - configs.logger_config - INFO - 📊 Прогресс обновлен: 84.3%
+2025-08-17 13:37:37,686 - configs.logger_config - INFO - 📊 Прогресс обновлен: 87.7%
+2025-08-17 13:37:38,863 - configs.logger_config - INFO - 📊 Прогресс обновлен: 91.0%
+2025-08-17 13:37:41,244 - configs.logger_config - INFO - 📊 Прогресс обновлен: 94.3%
+2025-08-17 13:37:42,435 - configs.logger_config - INFO - 📊 Прогресс обновлен: 97.7%
+2025-08-17 13:38:05,589 - configs.logger_config - INFO - 📊 Прогресс обновлен: 100.0%
+2025-08-17 13:38:05,710 - configs.logger_config - INFO - 🎉 Генерация завершена!
+2025-08-17 13:38:06,122 - configs.logger_config - INFO - 📥 Получен ответ: 200
+2025-08-17 13:38:07,162 - configs.logger_config - INFO - ✅ ИЗОБРАЖЕНИЕ УСПЕШНО СГЕНЕРИРОВАНО И ОТПРАВЛЕНО
+2025-08-17 13:38:08,455 - configs.logger_config - INFO - Лог с фото отправлен в логгер-бот: generated_images/image_20250817_133806_Osamu_Dazai_from_the_anime_The_Great_of_the_Stray.png
+2025-08-17 13:38:11,705 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 13:38:12,012 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 13:38:51,751 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 13:38:52,355 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 13:39:01,856 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 13:39:02,253 - configs.logger_config - INFO - 🚀 ЗАПУСК ПАРАЛЛЕЛЬНОЙ ГЕНЕРАЦИИ И МОНИТОРИНГА
+2025-08-17 13:39:02,254 - configs.logger_config - INFO - 🚀 Запуск мониторинга прогресса
+2025-08-17 13:39:02,254 - configs.logger_config - INFO - 📤 Отправка запроса на генерацию: http://127.0.0.1:7860/sdapi/v1/txt2img
+2025-08-17 13:39:03,436 - configs.logger_config - INFO - ✅ Генерация началась!
+2025-08-17 13:39:03,557 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-17 13:39:09,420 - configs.logger_config - INFO - 📊 Прогресс обновлен: 4.3%
+2025-08-17 13:39:10,621 - configs.logger_config - INFO - 📊 Прогресс обновлен: 7.7%
+2025-08-17 13:39:12,988 - configs.logger_config - INFO - 📊 Прогресс обновлен: 11.0%
+2025-08-17 13:39:15,356 - configs.logger_config - INFO - 📊 Прогресс обновлен: 14.3%
+2025-08-17 13:39:16,566 - configs.logger_config - INFO - 📊 Прогресс обновлен: 17.7%
+2025-08-17 13:39:18,951 - configs.logger_config - INFO - 📊 Прогресс обновлен: 21.0%
+2025-08-17 13:39:20,149 - configs.logger_config - INFO - 📊 Прогресс обновлен: 24.3%
+2025-08-17 13:39:22,537 - configs.logger_config - INFO - 📊 Прогресс обновлен: 27.7%
+2025-08-17 13:39:23,731 - configs.logger_config - INFO - 📊 Прогресс обновлен: 31.0%
+2025-08-17 13:39:26,103 - configs.logger_config - INFO - 📊 Прогресс обновлен: 34.3%
+2025-08-17 13:39:28,490 - configs.logger_config - INFO - 📊 Прогресс обновлен: 37.7%
+2025-08-17 13:39:29,676 - configs.logger_config - INFO - 📊 Прогресс обновлен: 41.0%
+2025-08-17 13:39:32,045 - configs.logger_config - INFO - 📊 Прогресс обновлен: 44.3%
+2025-08-17 13:39:33,324 - configs.logger_config - INFO - 📊 Прогресс обновлен: 47.7%
+2025-08-17 13:39:35,807 - configs.logger_config - INFO - 📊 Прогресс обновлен: 51.0%
+2025-08-17 13:39:37,001 - configs.logger_config - INFO - 📊 Прогресс обновлен: 54.3%
+2025-08-17 13:39:39,380 - configs.logger_config - INFO - 📊 Прогресс обновлен: 57.7%
+2025-08-17 13:39:40,576 - configs.logger_config - INFO - 📊 Прогресс обновлен: 61.0%
+2025-08-17 13:39:43,021 - configs.logger_config - INFO - 📊 Прогресс обновлен: 64.3%
+2025-08-17 13:39:45,430 - configs.logger_config - INFO - 📊 Прогресс обновлен: 67.7%
+2025-08-17 13:39:47,900 - configs.logger_config - INFO - 📊 Прогресс обновлен: 71.0%
+2025-08-17 13:39:49,079 - configs.logger_config - INFO - 📊 Прогресс обновлен: 74.3%
+2025-08-17 13:39:50,268 - configs.logger_config - INFO - 📊 Прогресс обновлен: 77.7%
+2025-08-17 13:39:52,649 - configs.logger_config - INFO - 📊 Прогресс обновлен: 81.0%
+2025-08-17 13:39:53,961 - configs.logger_config - INFO - 📊 Прогресс обновлен: 84.3%
+2025-08-17 13:39:56,307 - configs.logger_config - INFO - 📊 Прогресс обновлен: 87.7%
+2025-08-17 13:39:58,669 - configs.logger_config - INFO - 📊 Прогресс обновлен: 91.0%
+2025-08-17 13:39:59,859 - configs.logger_config - INFO - 📊 Прогресс обновлен: 94.3%
+2025-08-17 13:40:02,250 - configs.logger_config - INFO - 📊 Прогресс обновлен: 97.7%
+2025-08-17 13:40:30,148 - configs.logger_config - INFO - 📊 Прогресс обновлен: 100.0%
+2025-08-17 13:40:30,315 - configs.logger_config - INFO - 🎉 Генерация завершена!
+2025-08-17 13:40:30,771 - configs.logger_config - INFO - 📥 Получен ответ: 200
+2025-08-17 13:40:31,921 - configs.logger_config - INFO - ✅ ИЗОБРАЖЕНИЕ УСПЕШНО СГЕНЕРИРОВАНО И ОТПРАВЛЕНО
+2025-08-17 13:40:33,189 - configs.logger_config - INFO - Лог с фото отправлен в логгер-бот: generated_images/image_20250817_134030_Osamu_Dazai_stands_next_to_astolfo_on_the_street.png
+2025-08-17 13:40:36,644 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 13:41:05,458 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 13:41:05,869 - configs.logger_config - INFO - 🚀 ЗАПУСК ПАРАЛЛЕЛЬНОЙ ГЕНЕРАЦИИ И МОНИТОРИНГА
+2025-08-17 13:41:05,870 - configs.logger_config - INFO - 🚀 Запуск мониторинга прогресса
+2025-08-17 13:41:05,870 - configs.logger_config - INFO - 📤 Отправка запроса на генерацию: http://127.0.0.1:7860/sdapi/v1/txt2img
+2025-08-17 13:41:07,083 - configs.logger_config - INFO - ✅ Генерация началась!
+2025-08-17 13:41:07,273 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-17 13:41:13,183 - configs.logger_config - INFO - 📊 Прогресс обновлен: 4.3%
+2025-08-17 13:41:14,386 - configs.logger_config - INFO - 📊 Прогресс обновлен: 7.7%
+2025-08-17 13:41:15,568 - configs.logger_config - INFO - 📊 Прогресс обновлен: 11.0%
+2025-08-17 13:41:17,966 - configs.logger_config - INFO - 📊 Прогресс обновлен: 14.3%
+2025-08-17 13:41:19,160 - configs.logger_config - INFO - 📊 Прогресс обновлен: 17.7%
+2025-08-17 13:41:21,555 - configs.logger_config - INFO - 📊 Прогресс обновлен: 21.0%
+2025-08-17 13:41:22,740 - configs.logger_config - INFO - 📊 Прогресс обновлен: 24.3%
+2025-08-17 13:41:25,132 - configs.logger_config - INFO - 📊 Прогресс обновлен: 27.7%
+2025-08-17 13:41:27,530 - configs.logger_config - INFO - 📊 Прогресс обновлен: 31.0%
+2025-08-17 13:41:28,711 - configs.logger_config - INFO - 📊 Прогресс обновлен: 34.3%
+2025-08-17 13:41:31,136 - configs.logger_config - INFO - 📊 Прогресс обновлен: 37.7%
+2025-08-17 13:41:32,333 - configs.logger_config - INFO - 📊 Прогресс обновлен: 41.0%
+2025-08-17 13:41:34,738 - configs.logger_config - INFO - 📊 Прогресс обновлен: 44.3%
+2025-08-17 13:41:35,953 - configs.logger_config - INFO - 📊 Прогресс обновлен: 47.7%
+2025-08-17 13:41:38,311 - configs.logger_config - INFO - 📊 Прогресс обновлен: 51.0%
+2025-08-17 13:41:39,613 - configs.logger_config - INFO - 📊 Прогресс обновлен: 54.3%
+2025-08-17 13:41:42,006 - configs.logger_config - INFO - 📊 Прогресс обновлен: 57.7%
+2025-08-17 13:41:43,240 - configs.logger_config - INFO - 📊 Прогресс обновлен: 61.0%
+2025-08-17 13:41:45,723 - configs.logger_config - INFO - 📊 Прогресс обновлен: 64.3%
+2025-08-17 13:41:46,907 - configs.logger_config - INFO - 📊 Прогресс обновлен: 67.7%
+2025-08-17 13:41:49,350 - configs.logger_config - INFO - 📊 Прогресс обновлен: 71.0%
+2025-08-17 13:41:50,536 - configs.logger_config - INFO - 📊 Прогресс обновлен: 74.3%
+2025-08-17 13:41:52,920 - configs.logger_config - INFO - 📊 Прогресс обновлен: 77.7%
+2025-08-17 13:41:54,126 - configs.logger_config - INFO - 📊 Прогресс обновлен: 81.0%
+2025-08-17 13:41:56,532 - configs.logger_config - INFO - 📊 Прогресс обновлен: 84.3%
+2025-08-17 13:41:57,731 - configs.logger_config - INFO - 📊 Прогресс обновлен: 87.7%
+2025-08-17 13:42:00,191 - configs.logger_config - INFO - 📊 Прогресс обновлен: 91.0%
+2025-08-17 13:42:02,558 - configs.logger_config - INFO - 📊 Прогресс обновлен: 94.3%
+2025-08-17 13:42:03,747 - configs.logger_config - INFO - 📊 Прогресс обновлен: 97.7%
+2025-08-17 13:42:29,539 - configs.logger_config - INFO - 📥 Получен ответ: 200
+2025-08-17 13:42:29,540 - configs.logger_config - INFO - 🛑 Мониторинг прогресса остановлен
+2025-08-17 13:42:30,930 - configs.logger_config - INFO - ✅ ИЗОБРАЖЕНИЕ УСПЕШНО СГЕНЕРИРОВАНО И ОТПРАВЛЕНО
+2025-08-17 13:42:32,619 - configs.logger_config - INFO - Лог с фото отправлен в логгер-бот: generated_images/image_20250817_134229_Osamu_Dazai_from_the_anime_The_Great_of_the_Stray.png
+2025-08-17 13:42:35,994 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 13:42:36,383 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 13:43:11,486 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 13:43:11,889 - configs.logger_config - INFO - 🚀 ЗАПУСК ПАРАЛЛЕЛЬНОЙ ГЕНЕРАЦИИ И МОНИТОРИНГА
+2025-08-17 13:43:11,890 - configs.logger_config - INFO - 🚀 Запуск мониторинга прогресса
+2025-08-17 13:43:11,890 - configs.logger_config - INFO - 📤 Отправка запроса на генерацию: http://127.0.0.1:7860/sdapi/v1/txt2img
+2025-08-17 13:43:11,919 - configs.logger_config - INFO - ✅ Генерация началась!
+2025-08-17 13:43:12,066 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-17 13:43:19,106 - configs.logger_config - INFO - 📊 Прогресс обновлен: 4.3%
+2025-08-17 13:43:20,318 - configs.logger_config - INFO - 📊 Прогресс обновлен: 7.7%
+2025-08-17 13:43:22,691 - configs.logger_config - INFO - 📊 Прогресс обновлен: 11.0%
+2025-08-17 13:43:23,904 - configs.logger_config - INFO - 📊 Прогресс обновлен: 14.3%
+2025-08-17 13:43:26,290 - configs.logger_config - INFO - 📊 Прогресс обновлен: 17.7%
+2025-08-17 13:43:27,478 - configs.logger_config - INFO - 📊 Прогресс обновлен: 21.0%
+2025-08-17 13:43:29,859 - configs.logger_config - INFO - 📊 Прогресс обновлен: 24.3%
+2025-08-17 13:43:32,349 - configs.logger_config - INFO - 📊 Прогресс обновлен: 27.7%
+2025-08-17 13:43:33,567 - configs.logger_config - INFO - 📊 Прогресс обновлен: 31.0%
+2025-08-17 13:43:36,044 - configs.logger_config - INFO - 📊 Прогресс обновлен: 34.3%
+2025-08-17 13:43:38,443 - configs.logger_config - INFO - 📊 Прогресс обновлен: 41.0%
+2025-08-17 13:43:40,861 - configs.logger_config - INFO - 📊 Прогресс обновлен: 44.3%
+2025-08-17 13:43:43,301 - configs.logger_config - INFO - 📊 Прогресс обновлен: 47.7%
+2025-08-17 13:43:44,566 - configs.logger_config - INFO - 📊 Прогресс обновлен: 51.0%
+2025-08-17 13:43:46,960 - configs.logger_config - INFO - 📊 Прогресс обновлен: 54.3%
+2025-08-17 13:43:48,160 - configs.logger_config - INFO - 📊 Прогресс обновлен: 57.7%
+2025-08-17 13:43:50,589 - configs.logger_config - INFO - 📊 Прогресс обновлен: 61.0%
+2025-08-17 13:43:51,780 - configs.logger_config - INFO - 📊 Прогресс обновлен: 64.3%
+2025-08-17 13:43:54,192 - configs.logger_config - INFO - 📊 Прогресс обновлен: 67.7%
+2025-08-17 13:43:56,610 - configs.logger_config - INFO - 📊 Прогресс обновлен: 71.0%
+2025-08-17 13:43:58,011 - configs.logger_config - INFO - 📊 Прогресс обновлен: 74.3%
+2025-08-17 13:43:59,204 - configs.logger_config - INFO - 📊 Прогресс обновлен: 77.7%
+2025-08-17 13:44:01,587 - configs.logger_config - INFO - 📊 Прогресс обновлен: 81.0%
+2025-08-17 13:44:03,977 - configs.logger_config - INFO - 📊 Прогресс обновлен: 84.3%
+2025-08-17 13:44:06,375 - configs.logger_config - INFO - 📊 Прогресс обновлен: 87.7%
+2025-08-17 13:44:07,557 - configs.logger_config - INFO - 📊 Прогресс обновлен: 91.0%
+2025-08-17 13:44:09,918 - configs.logger_config - INFO - 📊 Прогресс обновлен: 94.3%
+2025-08-17 13:44:11,112 - configs.logger_config - INFO - 📊 Прогресс обновлен: 97.7%
+2025-08-17 13:44:38,895 - configs.logger_config - INFO - 📥 Получен ответ: 200
+2025-08-17 13:44:38,896 - configs.logger_config - INFO - 🛑 Мониторинг прогресса остановлен
+2025-08-17 13:44:40,360 - configs.logger_config - INFO - ✅ ИЗОБРАЖЕНИЕ УСПЕШНО СГЕНЕРИРОВАНО И ОТПРАВЛЕНО
+2025-08-17 13:44:41,945 - configs.logger_config - INFO - Лог с фото отправлен в логгер-бот: generated_images/image_20250817_134438_Osamu_Dazai_from_the_anime_The_Great_of_the_Stray.png
+2025-08-17 13:44:45,461 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 13:44:45,836 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 13:45:11,402 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 13:45:26,447 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 13:45:48,558 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 13:46:02,208 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 13:46:02,694 - configs.logger_config - INFO - 🚀 ЗАПУСК ПАРАЛЛЕЛЬНОЙ ГЕНЕРАЦИИ И МОНИТОРИНГА
+2025-08-17 13:46:02,694 - configs.logger_config - INFO - 🚀 Запуск мониторинга прогресса
+2025-08-17 13:46:02,694 - configs.logger_config - INFO - 📤 Отправка запроса на генерацию: http://127.0.0.1:7860/sdapi/v1/txt2img
+2025-08-17 13:46:02,724 - configs.logger_config - INFO - ✅ Генерация началась!
+2025-08-17 13:46:02,869 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-17 13:46:11,175 - configs.logger_config - INFO - 📊 Прогресс обновлен: 4.3%
+2025-08-17 13:46:12,397 - configs.logger_config - INFO - 📊 Прогресс обновлен: 7.7%
+2025-08-17 13:46:13,597 - configs.logger_config - INFO - 📊 Прогресс обновлен: 11.0%
+2025-08-17 13:46:16,056 - configs.logger_config - INFO - 📊 Прогресс обновлен: 14.3%
+2025-08-17 13:46:17,346 - configs.logger_config - INFO - 📊 Прогресс обновлен: 17.7%
+2025-08-17 13:46:19,734 - configs.logger_config - INFO - 📊 Прогресс обновлен: 21.0%
+2025-08-17 13:46:22,108 - configs.logger_config - INFO - 📊 Прогресс обновлен: 24.3%
+2025-08-17 13:46:23,305 - configs.logger_config - INFO - 📊 Прогресс обновлен: 27.7%
+2025-08-17 13:46:25,666 - configs.logger_config - INFO - 📊 Прогресс обновлен: 31.0%
+2025-08-17 13:46:28,057 - configs.logger_config - INFO - 📊 Прогресс обновлен: 34.3%
+2025-08-17 13:46:30,441 - configs.logger_config - INFO - 📊 Прогресс обновлен: 37.7%
+2025-08-17 13:46:31,648 - configs.logger_config - INFO - 📊 Прогресс обновлен: 41.0%
+2025-08-17 13:46:34,067 - configs.logger_config - INFO - 📊 Прогресс обновлен: 44.3%
+2025-08-17 13:46:35,364 - configs.logger_config - INFO - 📊 Прогресс обновлен: 47.7%
+2025-08-17 13:46:37,730 - configs.logger_config - INFO - 📊 Прогресс обновлен: 51.0%
+2025-08-17 13:46:38,916 - configs.logger_config - INFO - 📊 Прогресс обновлен: 54.3%
+2025-08-17 13:46:41,308 - configs.logger_config - INFO - 📊 Прогресс обновлен: 57.7%
+2025-08-17 13:46:42,486 - configs.logger_config - INFO - 📊 Прогресс обновлен: 61.0%
+2025-08-17 13:46:44,892 - configs.logger_config - INFO - 📊 Прогресс обновлен: 64.3%
+2025-08-17 13:46:47,263 - configs.logger_config - INFO - 📊 Прогресс обновлен: 67.7%
+2025-08-17 13:46:49,710 - configs.logger_config - INFO - 📊 Прогресс обновлен: 71.0%
+2025-08-17 13:46:50,896 - configs.logger_config - INFO - 📊 Прогресс обновлен: 74.3%
+2025-08-17 13:46:53,269 - configs.logger_config - INFO - 📊 Прогресс обновлен: 77.7%
+2025-08-17 13:46:54,452 - configs.logger_config - INFO - 📊 Прогресс обновлен: 81.0%
+2025-08-17 13:46:56,817 - configs.logger_config - INFO - 📊 Прогресс обновлен: 84.3%
+2025-08-17 13:46:59,239 - configs.logger_config - INFO - 📊 Прогресс обновлен: 87.7%
+2025-08-17 13:47:00,408 - configs.logger_config - INFO - 📊 Прогресс обновлен: 91.0%
+2025-08-17 13:47:02,889 - configs.logger_config - INFO - 📊 Прогресс обновлен: 94.3%
+2025-08-17 13:47:05,355 - configs.logger_config - INFO - 📊 Прогресс обновлен: 97.7%
+2025-08-17 13:47:34,830 - configs.logger_config - INFO - 📥 Получен ответ: 200
+2025-08-17 13:47:34,942 - configs.logger_config - INFO - 🛑 Мониторинг прогресса остановлен
+2025-08-17 13:47:36,397 - configs.logger_config - INFO - ✅ ИЗОБРАЖЕНИЕ УСПЕШНО СГЕНЕРИРОВАНО И ОТПРАВЛЕНО
+2025-08-17 13:47:37,732 - configs.logger_config - INFO - Лог с фото отправлен в логгер-бот: generated_images/image_20250817_134735_Osamu_Dazai_from_the_anime_The_Great_of_the_Stray.png
+2025-08-17 22:30:00,150 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-08-17 22:30:00,151 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-08-17 22:30:00,172 - configs.logger_config - INFO - Запуск Telegram бота для WebUI...
+2025-08-17 22:31:06,612 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 22:31:07,221 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 22:31:40,251 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 22:31:40,796 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 22:31:50,238 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 22:31:55,870 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 22:31:56,448 - configs.logger_config - INFO - 📤 Отправка запроса на генерацию: http://127.0.0.1:7860/sdapi/v1/txt2img
+2025-08-17 22:31:56,449 - configs.logger_config - INFO - 🚀 Запуск мониторинга прогресса
+2025-08-17 22:31:56,487 - configs.logger_config - INFO - ✅ Генерация началась!
+2025-08-17 22:31:56,612 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-08-17 22:32:07,186 - configs.logger_config - INFO - 📊 Прогресс обновлен: 4.3%
+2025-08-17 22:32:08,366 - configs.logger_config - INFO - 📊 Прогресс обновлен: 7.7%
+2025-08-17 22:32:10,758 - configs.logger_config - INFO - 📊 Прогресс обновлен: 11.0%
+2025-08-17 22:32:11,955 - configs.logger_config - INFO - 📊 Прогресс обновлен: 14.3%
+2025-08-17 22:32:14,347 - configs.logger_config - INFO - 📊 Прогресс обновлен: 17.7%
+2025-08-17 22:32:15,561 - configs.logger_config - INFO - 📊 Прогресс обновлен: 21.0%
+2025-08-17 22:32:17,990 - configs.logger_config - INFO - 📊 Прогресс обновлен: 24.3%
+2025-08-17 22:32:19,195 - configs.logger_config - INFO - 📊 Прогресс обновлен: 27.7%
+2025-08-17 22:32:21,620 - configs.logger_config - INFO - 📊 Прогресс обновлен: 31.0%
+2025-08-17 22:32:24,182 - configs.logger_config - INFO - 📊 Прогресс обновлен: 34.3%
+2025-08-17 22:32:25,372 - configs.logger_config - INFO - 📊 Прогресс обновлен: 37.7%
+2025-08-17 22:32:26,557 - configs.logger_config - INFO - 📊 Прогресс обновлен: 41.0%
+2025-08-17 22:32:28,943 - configs.logger_config - INFO - 📊 Прогресс обновлен: 44.3%
+2025-08-17 22:32:30,135 - configs.logger_config - INFO - 📊 Прогресс обновлен: 47.7%
+2025-08-17 22:32:32,519 - configs.logger_config - INFO - 📊 Прогресс обновлен: 51.0%
+2025-08-17 22:32:33,703 - configs.logger_config - INFO - 📊 Прогресс обновлен: 54.3%
+2025-08-17 22:32:36,077 - configs.logger_config - INFO - 📊 Прогресс обновлен: 57.7%
+2025-08-17 22:32:38,614 - configs.logger_config - INFO - 📊 Прогресс обновлен: 61.0%
+2025-08-17 22:32:39,891 - configs.logger_config - INFO - 📊 Прогресс обновлен: 64.3%
+2025-08-17 22:32:42,265 - configs.logger_config - INFO - 📊 Прогресс обновлен: 67.7%
+2025-08-17 22:32:44,663 - configs.logger_config - INFO - 📊 Прогресс обновлен: 71.0%
+2025-08-17 22:32:45,872 - configs.logger_config - INFO - 📊 Прогресс обновлен: 74.3%
+2025-08-17 22:32:47,074 - configs.logger_config - INFO - 📊 Прогресс обновлен: 77.7%
+2025-08-17 22:32:49,510 - configs.logger_config - INFO - 📊 Прогресс обновлен: 81.0%
+2025-08-17 22:32:50,872 - configs.logger_config - INFO - 📊 Прогресс обновлен: 84.3%
+2025-08-17 22:32:53,309 - configs.logger_config - INFO - 📊 Прогресс обновлен: 87.7%
+2025-08-17 22:32:54,508 - configs.logger_config - INFO - 📊 Прогресс обновлен: 91.0%
+2025-08-17 22:32:56,943 - configs.logger_config - INFO - 📊 Прогресс обновлен: 94.3%
+2025-08-17 22:32:58,270 - configs.logger_config - INFO - 📊 Прогресс обновлен: 97.7%
+2025-08-17 22:33:23,700 - configs.logger_config - INFO - 📊 Прогресс обновлен: 100.0%
+2025-08-17 22:33:23,932 - configs.logger_config - INFO - 🎉 Генерация завершена!
+2025-08-17 22:33:24,223 - configs.logger_config - INFO - 📥 Получен ответ: 200
+2025-08-17 22:33:25,648 - configs.logger_config - INFO - ✅ ИЗОБРАЖЕНИЕ УСПЕШНО СГЕНЕРИРОВАНО И ОТПРАВЛЕНО
+2025-08-17 22:33:27,130 - configs.logger_config - INFO - Лог с фото отправлен в логгер-бот: generated_images/image_20250817_223324_.png
+2025-08-17 23:58:31,059 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-08-17 23:58:31,060 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-08-17 23:58:31,083 - configs.logger_config - INFO - Запуск Telegram бота для WebUI...
+2025-08-17 23:59:30,541 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-08-17 23:59:31,169 - configs.logger_config - INFO - 🚀 Запуск мониторинга прогресса
+2025-08-17 23:59:31,171 - configs.logger_config - INFO - 📤 Отправка запроса на генерацию: http://127.0.0.1:7860/sdapi/v1/txt2img
+2025-08-18 00:01:16,356 - configs.logger_config - INFO - 📥 Получен ответ: 200
+2025-08-18 00:01:18,365 - configs.logger_config - INFO - ✅ ИЗОБРАЖЕНИЕ УСПЕШНО СГЕНЕРИРОВАНО И ОТПРАВЛЕНО
+2025-08-18 00:01:19,739 - configs.logger_config - INFO - Лог с фото отправлен в логгер-бот: generated_images/image_20250818_000116_solo_1girl_from_below_looking_at_viewer_standi.png
+2025-08-18 00:01:22,861 - asyncio - ERROR - Task exception was never retrieved
+future: <Task finished name='Task-26' coro=<GenerationEngine.monitor_progress_task() done, defined at C:\Users\mcgaw\Desktop\bot\configs\generation_engine.py:159> exception=BadRequest('Message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message')>
+Traceback (most recent call last):
+  File "C:\Users\mcgaw\Desktop\bot\configs\generation_engine.py", line 214, in monitor_progress_task
+    await status_message.edit_text("🎨 Инициализация генерации...")
+  File "C:\Users\mcgaw\AppData\Local\Programs\Python\Python310\lib\site-packages\telegram\_message.py", line 3904, in edit_text
+    return await self.get_bot().edit_message_text(
+  File "C:\Users\mcgaw\AppData\Local\Programs\Python\Python310\lib\site-packages\telegram\ext\_extbot.py", line 1723, in edit_message_text
+    return await super().edit_message_text(
+  File "C:\Users\mcgaw\AppData\Local\Programs\Python\Python310\lib\site-packages\telegram\_bot.py", line 4294, in edit_message_text
+    return await self._send_message(
+  File "C:\Users\mcgaw\AppData\Local\Programs\Python\Python310\lib\site-packages\telegram\ext\_extbot.py", line 630, in _send_message
+    result = await super()._send_message(
+  File "C:\Users\mcgaw\AppData\Local\Programs\Python\Python310\lib\site-packages\telegram\_bot.py", line 810, in _send_message
+    result = await self._post(
+  File "C:\Users\mcgaw\AppData\Local\Programs\Python\Python310\lib\site-packages\telegram\_bot.py", line 698, in _post
+    return await self._do_post(
+  File "C:\Users\mcgaw\AppData\Local\Programs\Python\Python310\lib\site-packages\telegram\ext\_extbot.py", line 370, in _do_post
+    return await super()._do_post(
+  File "C:\Users\mcgaw\AppData\Local\Programs\Python\Python310\lib\site-packages\telegram\_bot.py", line 727, in _do_post
+    result = await request.post(
+  File "C:\Users\mcgaw\AppData\Local\Programs\Python\Python310\lib\site-packages\telegram\request\_baserequest.py", line 197, in post
+    result = await self._request_wrapper(
+  File "C:\Users\mcgaw\AppData\Local\Programs\Python\Python310\lib\site-packages\telegram\request\_baserequest.py", line 374, in _request_wrapper
+    raise exception
+telegram.error.BadRequest: Message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+2025-08-18 09:03:02,457 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-08-18 09:03:02,459 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-08-18 09:03:02,480 - configs.logger_config - INFO - Запуск Telegram бота для WebUI...
+2025-11-27 21:10:45,911 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-11-27 21:10:45,912 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-11-27 21:10:45,972 - configs.logger_config - INFO - Запуск Telegram бота для WebUI...
+2025-11-27 21:11:04,358 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 21:11:05,970 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 21:11:06,828 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 21:29:33,101 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-11-27 21:29:33,101 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-11-27 21:30:50,511 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-11-27 21:30:50,511 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-11-27 21:32:27,638 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-11-27 21:32:27,639 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-11-27 21:35:31,624 - configs.logger_config - INFO - LoRA Manager инициализирован. Путь: models/Lora
+2025-11-27 21:35:31,770 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-11-27 21:35:31,770 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-11-27 21:37:09,611 - configs.logger_config - INFO - LoRA Manager инициализирован. Путь: models/Lora
+2025-11-27 21:37:09,611 - configs.logger_config - INFO - LoRA Manager успешно инициализирован
+2025-11-27 21:37:09,774 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-11-27 21:37:09,774 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-11-27 21:38:03,680 - configs.logger_config - INFO - LoRA Manager инициализирован. Путь: models/Lora
+2025-11-27 21:38:03,680 - configs.logger_config - INFO - LoRA Manager успешно инициализирован
+2025-11-27 21:38:03,821 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-11-27 21:38:03,821 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-11-27 21:40:26,831 - configs.logger_config - INFO - LoRA Manager инициализирован. Путь: models/Lora
+2025-11-27 21:40:26,831 - configs.logger_config - INFO - LoRA Manager успешно инициализирован
+2025-11-27 21:40:26,966 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-11-27 21:40:26,966 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-11-27 21:40:27,024 - configs.logger_config - INFO - Запуск Telegram бота для WebUI...
+2025-11-27 21:41:08,320 - telegram.ext.Updater - ERROR - Error while calling `get_updates` one more time to mark all fetched updates as read: %s. Suppressing error to ensure graceful shutdown. When polling for updates is restarted, updates may be fetched again. Please adjust timeouts via `ApplicationBuilder` or the parameter `get_updates_request` of `Bot`.
+Traceback (most recent call last):
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\httpx\_transports\default.py", line 394, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\httpcore\_async\connection_pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\httpcore\_async\connection_pool.py", line 232, in handle_async_request
+    connection = await pool_request.wait_for_connection(timeout=timeout)
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\httpcore\_async\connection_pool.py", line 35, in wait_for_connection
+    await self._connection_acquired.wait(timeout=timeout)
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\httpcore\_synchronization.py", line 149, in wait
+    with map_exceptions(anyio_exc_map):
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\contextlib.py", line 153, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.PoolTimeout
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\telegram\request\_httpxrequest.py", line 279, in do_request
+    res = await self._client.request(
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\httpx\_client.py", line 1540, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\httpx\_client.py", line 1629, in send
+    response = await self._send_handling_auth(
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\httpx\_client.py", line 1657, in _send_handling_auth
+    response = await self._send_handling_redirects(
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\httpx\_client.py", line 1694, in _send_handling_redirects
+    response = await self._send_single_request(request)
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\httpx\_client.py", line 1730, in _send_single_request
+    response = await transport.handle_async_request(request)
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\httpx\_transports\default.py", line 393, in handle_async_request
+    with map_httpcore_exceptions():
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\contextlib.py", line 153, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.PoolTimeout
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\telegram\ext\_updater.py", line 400, in _get_updates_cleanup
+    await self.bot.get_updates(
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\telegram\ext\_extbot.py", line 676, in get_updates
+    updates = await super().get_updates(
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\telegram\_bot.py", line 4780, in get_updates
+    await self._post(
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\telegram\_bot.py", line 703, in _post
+    return await self._do_post(
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\telegram\ext\_extbot.py", line 372, in _do_post
+    return await super()._do_post(
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\telegram\_bot.py", line 732, in _do_post
+    result = await request.post(
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\telegram\request\_baserequest.py", line 305, in _request_wrapper
+    code, payload = await self.do_request(
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\telegram\request\_httpxrequest.py", line 289, in do_request
+    raise TimedOut(
+telegram.error.TimedOut: Pool timeout: All connections in the connection pool are occupied. Request was *not* sent to Telegram. Consider adjusting the connection pool size or the pool timeout.
+2025-11-27 21:41:27,956 - configs.logger_config - INFO - LoRA Manager инициализирован. Путь: models/Lora
+2025-11-27 21:41:27,956 - configs.logger_config - INFO - LoRA Manager успешно инициализирован
+2025-11-27 21:41:28,058 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-11-27 21:41:28,058 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-11-27 21:41:28,081 - configs.logger_config - INFO - Запуск Telegram бота для WebUI...
+2025-11-27 21:41:30,526 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 21:41:32,908 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 21:41:33,064 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 21:41:35,456 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 21:41:39,953 - configs.logger_config - ERROR - Ошибка: Can't parse entities: can't find end of the entity starting at byte offset 240
+2025-11-27 21:41:40,261 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 22:03:55,447 - configs.logger_config - INFO - LoRA Manager инициализирован. Путь: models/Lora
+2025-11-27 22:03:55,448 - configs.logger_config - INFO - LoRA Manager успешно инициализирован
+2025-11-27 22:03:55,701 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-11-27 22:03:55,703 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-11-27 22:03:55,727 - configs.logger_config - INFO - Запуск Telegram бота для WebUI...
+2025-11-27 22:04:03,598 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 22:04:04,297 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 22:04:36,343 - configs.logger_config - ERROR - Ошибка: Can't parse entities: can't find end of the entity starting at byte offset 226
+2025-11-27 22:04:36,859 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 22:04:40,060 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 22:05:05,066 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 22:05:08,846 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 22:05:18,172 - configs.logger_config - ERROR - Ошибка: Can't parse entities: can't find end of the entity starting at byte offset 226
+2025-11-27 22:05:18,757 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 22:09:41,361 - configs.logger_config - INFO - LoRA Manager инициализирован. Путь: models/Lora
+2025-11-27 22:09:41,362 - configs.logger_config - INFO - LoRA Manager успешно инициализирован
+2025-11-27 22:09:41,524 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-11-27 22:09:41,525 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-11-27 22:09:41,589 - configs.logger_config - INFO - Запуск Telegram бота для WebUI...
+2025-11-27 22:09:54,609 - configs.logger_config - ERROR - Ошибка: Can't parse entities: can't find end of the entity starting at byte offset 206
+2025-11-27 22:09:56,121 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 22:12:33,972 - configs.logger_config - INFO - LoRA Manager инициализирован. Путь: models/Lora
+2025-11-27 22:12:33,973 - configs.logger_config - INFO - LoRA Manager успешно инициализирован
+2025-11-27 22:12:34,142 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-11-27 22:12:34,142 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-11-27 22:12:34,202 - configs.logger_config - INFO - Запуск Telegram бота для WebUI...
+2025-11-27 22:12:46,075 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 22:13:21,614 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 22:13:23,968 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 22:15:07,803 - configs.logger_config - ERROR - Ошибка: httpx.RemoteProtocolError: Server disconnected without sending a response.
+2025-11-27 22:15:10,852 - configs.logger_config - ERROR - Ошибка: httpx.ConnectError: All connection attempts failed
+2025-11-27 22:15:14,398 - configs.logger_config - ERROR - Ошибка: httpx.ConnectError: All connection attempts failed
+2025-11-27 22:15:18,696 - configs.logger_config - ERROR - Ошибка: httpx.ConnectError: All connection attempts failed
+2025-11-27 22:15:37,938 - configs.logger_config - INFO - LoRA Manager инициализирован. Путь: models/Lora
+2025-11-27 22:15:37,938 - configs.logger_config - INFO - LoRA Manager успешно инициализирован
+2025-11-27 22:15:38,088 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-11-27 22:15:38,089 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-11-27 22:15:38,115 - configs.logger_config - INFO - Запуск Telegram бота для WebUI...
+2025-11-27 22:15:40,491 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 22:15:50,960 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 22:16:05,409 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 22:16:37,793 - configs.logger_config - INFO - LoRA загружена: Male_Underwear__-_Boxer_briefs_untagged_132294.safetensors
+2025-11-27 22:45:51,795 - configs.logger_config - INFO - LoRA путь: C:\Users\LightPC\Desktop\stable-diffusion-webui-master\models\Lora
+2025-11-27 22:45:51,795 - configs.logger_config - INFO - LoRA путь: C:\Users\LightPC\Desktop\stable-diffusion-webui-master\models\Lora
+2025-11-27 22:45:51,795 - configs.logger_config - INFO - LoRA Manager успешно инициализирован
+2025-11-27 22:45:51,980 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-11-27 22:45:51,981 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-11-27 22:57:16,637 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-11-27 22:57:16,638 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-11-27 22:57:16,639 - configs.logger_config - INFO - LoRA Manager инициализирован. Путь: models/Lora
+2025-11-27 22:57:16,639 - configs.logger_config - INFO - LoRA Manager успешно инициализирован
+2025-11-27 22:57:16,696 - configs.logger_config - INFO - Запуск Telegram бота для WebUI...
+2025-11-27 22:58:00,898 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 23:00:31,389 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 23:00:33,500 - configs.logger_config - ERROR - Ошибка: Message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+2025-11-27 23:00:34,343 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 23:00:35,230 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 23:00:39,608 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 23:01:28,771 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-11-27 23:01:28,772 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-11-27 23:01:28,772 - configs.logger_config - INFO - LoRA Manager инициализирован. Путь: models/Lora
+2025-11-27 23:01:28,773 - configs.logger_config - INFO - LoRA Manager успешно инициализирован
+2025-11-27 23:01:28,833 - configs.logger_config - INFO - Запуск Telegram бота для WebUI...
+2025-11-27 23:01:39,899 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 23:01:42,623 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 23:01:46,911 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 23:02:01,381 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 23:02:48,994 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-11-27 23:02:48,995 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-11-27 23:02:48,996 - configs.logger_config - INFO - LoRA Manager инициализирован. Путь: models/Lora
+2025-11-27 23:02:48,996 - configs.logger_config - INFO - LoRA Manager успешно инициализирован
+2025-11-27 23:02:49,054 - configs.logger_config - INFO - Запуск Telegram бота для WebUI...
+2025-11-27 23:02:58,364 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 23:03:02,110 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 23:03:05,241 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 23:03:10,093 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 23:03:15,336 - configs.logger_config - ERROR - Ошибка: 'LoraManager' object has no attribute 'download_lora'
+2025-11-27 23:03:16,862 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 23:15:17,891 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-11-27 23:15:17,892 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-11-27 23:15:17,892 - configs.logger_config - INFO - LoRA Manager успешно инициализирован
+2025-11-27 23:15:17,914 - configs.logger_config - INFO - Запуск Telegram бота для WebUI...
+2025-11-27 23:15:35,118 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 23:18:46,230 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-11-27 23:18:46,231 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-11-27 23:18:46,232 - configs.logger_config - INFO - LoRA Manager успешно инициализирован
+2025-11-27 23:18:46,292 - configs.logger_config - INFO - Запуск Telegram бота для WebUI...
+2025-11-27 23:19:10,131 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 23:20:28,011 - configs.logger_config - ERROR - Ошибка: httpx.RemoteProtocolError: Server disconnected without sending a response.
+2025-11-27 23:20:31,060 - configs.logger_config - ERROR - Ошибка: httpx.ConnectError: All connection attempts failed
+2025-11-27 23:20:41,246 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-11-27 23:20:41,247 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-11-27 23:20:41,248 - configs.logger_config - INFO - LoRA Manager успешно инициализирован
+2025-11-27 23:20:41,270 - configs.logger_config - INFO - Запуск Telegram бота для WebUI...
+2025-11-29 00:19:05,928 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-11-29 00:19:05,930 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-11-29 00:19:05,931 - configs.logger_config - INFO - LoRA Manager успешно инициализирован
+2025-11-29 00:19:05,958 - configs.logger_config - INFO - Запуск Telegram бота для WebUI...
+2025-11-29 00:20:55,643 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-29 01:00:27,726 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-29 01:01:19,562 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-29 01:01:20,853 - configs.logger_config - INFO - 🌐 Промпт переведен: '1парень, голый, нагота, лежит, 1член, тусы боксеры, кровь,' -> '1 guy, naked, nudity, lying, 1 member, boxer shorts, blood,'
+2025-11-29 01:01:20,854 - configs.logger_config - INFO - 🚀 Запуск мониторинга прогресса
+2025-11-29 01:01:20,855 - configs.logger_config - INFO - 📤 Отправка запроса на генерацию: http://127.0.0.1:7860/sdapi/v1/txt2img
+2025-11-29 01:01:22,022 - configs.logger_config - INFO - ✅ Генерация началась!
+2025-11-29 01:01:22,164 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-11-29 01:01:33,814 - configs.logger_config - INFO - 📊 Прогресс обновлен: 4.3%
+2025-11-29 01:01:36,316 - configs.logger_config - INFO - 📊 Прогресс обновлен: 7.7%
+2025-11-29 01:01:40,105 - configs.logger_config - INFO - 📊 Прогресс обновлен: 11.0%
+2025-11-29 01:01:43,720 - configs.logger_config - INFO - 📊 Прогресс обновлен: 14.3%
+2025-11-29 01:01:47,345 - configs.logger_config - INFO - 📊 Прогресс обновлен: 17.7%
+2025-11-29 01:01:50,992 - configs.logger_config - INFO - 📊 Прогресс обновлен: 21.0%
+2025-11-29 01:01:54,620 - configs.logger_config - INFO - 📊 Прогресс обновлен: 24.3%
+2025-11-29 01:01:59,195 - configs.logger_config - INFO - 📊 Прогресс обновлен: 27.7%
+2025-11-29 01:02:01,620 - configs.logger_config - INFO - 📊 Прогресс обновлен: 31.0%
+2025-11-29 01:02:05,274 - configs.logger_config - INFO - 📊 Прогресс обновлен: 34.3%
+2025-11-29 01:02:10,156 - configs.logger_config - INFO - 📊 Прогресс обновлен: 37.7%
+2025-11-29 01:02:12,677 - configs.logger_config - INFO - 📊 Прогресс обновлен: 41.0%
+2025-11-29 01:02:16,417 - configs.logger_config - INFO - 📊 Прогресс обновлен: 44.3%
+2025-11-29 01:02:19,002 - configs.logger_config - INFO - 📊 Прогресс обновлен: 47.7%
+2025-11-29 01:02:22,626 - configs.logger_config - INFO - 📊 Прогресс обновлен: 51.0%
+2025-11-29 01:02:26,242 - configs.logger_config - INFO - 📊 Прогресс обновлен: 54.3%
+2025-11-29 01:02:29,800 - configs.logger_config - INFO - 📊 Прогресс обновлен: 57.7%
+2025-11-29 01:02:33,444 - configs.logger_config - INFO - 📊 Прогресс обновлен: 61.0%
+2025-11-29 01:02:37,056 - configs.logger_config - INFO - 📊 Прогресс обновлен: 64.3%
+2025-11-29 01:02:40,733 - configs.logger_config - INFO - 📊 Прогресс обновлен: 67.7%
+2025-11-29 01:02:45,597 - configs.logger_config - INFO - 📊 Прогресс обновлен: 71.0%
+2025-11-29 01:02:46,884 - configs.logger_config - INFO - 📊 Прогресс обновлен: 74.3%
+2025-11-29 01:02:50,630 - configs.logger_config - INFO - 📊 Прогресс обновлен: 77.7%
+2025-11-29 01:02:54,310 - configs.logger_config - INFO - 📊 Прогресс обновлен: 81.0%
+2025-11-29 01:02:58,108 - configs.logger_config - INFO - 📊 Прогресс обновлен: 84.3%
+2025-11-29 01:03:01,879 - configs.logger_config - INFO - 📊 Прогресс обновлен: 87.7%
+2025-11-29 01:03:05,495 - configs.logger_config - INFO - 📊 Прогресс обновлен: 91.0%
+2025-11-29 01:03:09,104 - configs.logger_config - INFO - 📊 Прогресс обновлен: 94.3%
+2025-11-29 01:03:12,728 - configs.logger_config - INFO - 📊 Прогресс обновлен: 97.7%
+2025-11-29 01:03:58,119 - configs.logger_config - INFO - 📊 Прогресс обновлен: 100.0%
+2025-11-29 01:03:58,248 - configs.logger_config - INFO - 🎉 Генерация завершена!
+2025-11-29 01:03:59,226 - configs.logger_config - INFO - 📥 Получен ответ: 200
+2025-11-29 01:04:02,253 - configs.logger_config - INFO - 🎭 Добавлена реакция: 🔥
+2025-11-29 01:04:02,255 - configs.logger_config - INFO - ✅ ИЗОБРАЖЕНИЕ УСПЕШНО СГЕНЕРИРОВАНО И ОТПРАВЛЕНО
+2025-11-29 01:04:04,686 - configs.logger_config - INFO - Лог с фото отправлен в логгер-бот: generated_images/image_20251129_010359_1парень_голый_нагота_лежит_1член_тусы_боксеры.png
+2025-11-29 01:04:11,002 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-29 01:04:16,585 - configs.logger_config - INFO - 🌐 Промпт переведен: 'порно' -> 'porn'
+2025-11-29 01:04:16,586 - configs.logger_config - INFO - 🚀 Запуск мониторинга прогресса
+2025-11-29 01:04:16,586 - configs.logger_config - INFO - 📤 Отправка запроса на генерацию: http://127.0.0.1:7860/sdapi/v1/txt2img
+2025-11-29 01:04:17,744 - configs.logger_config - INFO - ✅ Генерация началась!
+2025-11-29 01:04:17,864 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-11-29 01:04:34,423 - configs.logger_config - INFO - 📊 Прогресс обновлен: 4.3%
+2025-11-29 01:04:35,643 - configs.logger_config - INFO - 📊 Прогресс обновлен: 7.7%
+2025-11-29 01:04:38,075 - configs.logger_config - INFO - 📊 Прогресс обновлен: 11.0%
+2025-11-29 01:04:40,504 - configs.logger_config - INFO - 📊 Прогресс обновлен: 14.3%
+2025-11-29 01:04:42,931 - configs.logger_config - INFO - 📊 Прогресс обновлен: 17.7%
+2025-11-29 01:04:45,344 - configs.logger_config - INFO - 📊 Прогресс обновлен: 21.0%
+2025-11-29 01:04:47,759 - configs.logger_config - INFO - 📊 Прогресс обновлен: 24.3%
+2025-11-29 01:04:50,215 - configs.logger_config - INFO - 📊 Прогресс обновлен: 27.7%
+2025-11-29 01:04:52,638 - configs.logger_config - INFO - 📊 Прогресс обновлен: 31.0%
+2025-11-29 01:04:55,054 - configs.logger_config - INFO - 📊 Прогресс обновлен: 34.3%
+2025-11-29 01:04:58,677 - configs.logger_config - INFO - 📊 Прогресс обновлен: 37.7%
+2025-11-29 01:04:59,992 - configs.logger_config - INFO - 📊 Прогресс обновлен: 41.0%
+2025-11-29 01:05:02,548 - configs.logger_config - INFO - 📊 Прогресс обновлен: 44.3%
+2025-11-29 01:05:04,929 - configs.logger_config - INFO - 📊 Прогресс обновлен: 47.7%
+2025-11-29 01:05:07,325 - configs.logger_config - INFO - 📊 Прогресс обновлен: 51.0%
+2025-11-29 01:05:09,825 - configs.logger_config - INFO - 📊 Прогресс обновлен: 54.3%
+2025-11-29 01:05:12,250 - configs.logger_config - INFO - 📊 Прогресс обновлен: 57.7%
+2025-11-29 01:05:14,692 - configs.logger_config - INFO - 📊 Прогресс обновлен: 61.0%
+2025-11-29 01:05:17,193 - configs.logger_config - INFO - 📊 Прогресс обновлен: 64.3%
+2025-11-29 01:05:19,669 - configs.logger_config - INFO - 📊 Прогресс обновлен: 67.7%
+2025-11-29 01:05:22,077 - configs.logger_config - INFO - 📊 Прогресс обновлен: 71.0%
+2025-11-29 01:05:23,261 - configs.logger_config - INFO - 📊 Прогресс обновлен: 74.3%
+2025-11-29 01:05:25,655 - configs.logger_config - INFO - 📊 Прогресс обновлен: 77.7%
+2025-11-29 01:05:29,257 - configs.logger_config - INFO - 📊 Прогресс обновлен: 81.0%
+2025-11-29 01:05:31,652 - configs.logger_config - INFO - 📊 Прогресс обновлен: 84.3%
+2025-11-29 01:05:34,054 - configs.logger_config - INFO - 📊 Прогресс обновлен: 87.7%
+2025-11-29 01:05:36,534 - configs.logger_config - INFO - 📊 Прогресс обновлен: 91.0%
+2025-11-29 01:05:38,998 - configs.logger_config - INFO - 📊 Прогресс обновлен: 94.3%
+2025-11-29 01:05:40,328 - configs.logger_config - INFO - 📊 Прогресс обновлен: 97.7%
+2025-11-29 01:06:26,394 - configs.logger_config - INFO - 📊 Прогресс обновлен: 100.0%
+2025-11-29 01:06:26,592 - configs.logger_config - INFO - 🎉 Генерация завершена!
+2025-11-29 01:06:53,941 - configs.logger_config - ERROR - ❌ Ошибка запроса генерации: ('Connection aborted.', ConnectionResetError(10054, 'Удаленный хост принудительно разорвал существующее подключение', None, 10054, None))
+2025-11-29 01:06:53,944 - configs.logger_config - ERROR - 💥 КРИТИЧЕСКАЯ ОШИБКА: ('Connection aborted.', ConnectionResetError(10054, 'Удаленный хост принудительно разорвал существующее подключение', None, 10054, None))
+2025-11-29 01:17:13,656 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-11-29 01:17:13,658 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-11-29 01:17:13,659 - configs.logger_config - INFO - LoRA Manager успешно инициализирован
+2025-11-29 01:17:13,721 - configs.logger_config - INFO - Запуск Telegram бота для WebUI...
+2025-11-29 01:18:00,100 - configs.logger_config - ERROR - Ошибка: httpx.RemoteProtocolError: Server disconnected without sending a response.
+2025-11-29 01:18:03,145 - configs.logger_config - ERROR - Ошибка: httpx.ConnectError: All connection attempts failed
+2025-11-29 01:18:06,698 - configs.logger_config - ERROR - Ошибка: httpx.ConnectError: All connection attempts failed
+2025-11-29 01:18:10,994 - configs.logger_config - ERROR - Ошибка: httpx.ConnectError: All connection attempts failed
+2025-11-29 01:18:16,420 - configs.logger_config - ERROR - Ошибка: httpx.ConnectError: All connection attempts failed
+2025-11-29 01:18:23,535 - configs.logger_config - ERROR - Ошибка: httpx.ConnectError: All connection attempts failed
+2025-11-29 01:18:33,171 - configs.logger_config - ERROR - Ошибка: httpx.ConnectError: All connection attempts failed
+2025-11-29 01:18:46,613 - configs.logger_config - ERROR - Ошибка: httpx.ConnectError: All connection attempts failed
+2025-11-29 01:19:05,741 - configs.logger_config - ERROR - Ошибка: httpx.ConnectError: All connection attempts failed
+2025-11-29 01:19:33,414 - configs.logger_config - ERROR - Ошибка: httpx.ConnectError: All connection attempts failed
+2025-11-29 01:20:05,455 - configs.logger_config - ERROR - Ошибка: httpx.ConnectError: All connection attempts failed
+2025-11-29 01:20:37,504 - configs.logger_config - ERROR - Ошибка: httpx.ConnectError: All connection attempts failed
+2025-11-29 01:21:09,555 - configs.logger_config - ERROR - Ошибка: httpx.ConnectError: All connection attempts failed
+2025-11-29 01:21:41,610 - configs.logger_config - ERROR - Ошибка: httpx.ConnectError: All connection attempts failed

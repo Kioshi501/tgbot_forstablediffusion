@@ -1,0 +1,302 @@
+2025-11-27 21:10:45,911 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-11-27 21:10:45,912 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-11-27 21:10:45,972 - configs.logger_config - INFO - Запуск Telegram бота для WebUI...
+2025-11-27 21:11:04,358 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 21:11:05,970 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 21:11:06,828 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 21:29:33,101 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-11-27 21:29:33,101 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-11-27 21:30:50,511 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-11-27 21:30:50,511 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-11-27 21:32:27,638 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-11-27 21:32:27,639 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-11-27 21:35:31,624 - configs.logger_config - INFO - LoRA Manager инициализирован. Путь: models/Lora
+2025-11-27 21:35:31,770 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-11-27 21:35:31,770 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-11-27 21:37:09,611 - configs.logger_config - INFO - LoRA Manager инициализирован. Путь: models/Lora
+2025-11-27 21:37:09,611 - configs.logger_config - INFO - LoRA Manager успешно инициализирован
+2025-11-27 21:37:09,774 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-11-27 21:37:09,774 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-11-27 21:38:03,680 - configs.logger_config - INFO - LoRA Manager инициализирован. Путь: models/Lora
+2025-11-27 21:38:03,680 - configs.logger_config - INFO - LoRA Manager успешно инициализирован
+2025-11-27 21:38:03,821 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-11-27 21:38:03,821 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-11-27 21:40:26,831 - configs.logger_config - INFO - LoRA Manager инициализирован. Путь: models/Lora
+2025-11-27 21:40:26,831 - configs.logger_config - INFO - LoRA Manager успешно инициализирован
+2025-11-27 21:40:26,966 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-11-27 21:40:26,966 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-11-27 21:40:27,024 - configs.logger_config - INFO - Запуск Telegram бота для WebUI...
+2025-11-27 21:41:08,320 - telegram.ext.Updater - ERROR - Error while calling `get_updates` one more time to mark all fetched updates as read: %s. Suppressing error to ensure graceful shutdown. When polling for updates is restarted, updates may be fetched again. Please adjust timeouts via `ApplicationBuilder` or the parameter `get_updates_request` of `Bot`.
+Traceback (most recent call last):
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\httpx\_transports\default.py", line 101, in map_httpcore_exceptions
+    yield
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\httpx\_transports\default.py", line 394, in handle_async_request
+    resp = await self._pool.handle_async_request(req)
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\httpcore\_async\connection_pool.py", line 256, in handle_async_request
+    raise exc from None
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\httpcore\_async\connection_pool.py", line 232, in handle_async_request
+    connection = await pool_request.wait_for_connection(timeout=timeout)
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\httpcore\_async\connection_pool.py", line 35, in wait_for_connection
+    await self._connection_acquired.wait(timeout=timeout)
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\httpcore\_synchronization.py", line 149, in wait
+    with map_exceptions(anyio_exc_map):
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\contextlib.py", line 153, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\httpcore\_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.PoolTimeout
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\telegram\request\_httpxrequest.py", line 279, in do_request
+    res = await self._client.request(
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\httpx\_client.py", line 1540, in request
+    return await self.send(request, auth=auth, follow_redirects=follow_redirects)
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\httpx\_client.py", line 1629, in send
+    response = await self._send_handling_auth(
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\httpx\_client.py", line 1657, in _send_handling_auth
+    response = await self._send_handling_redirects(
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\httpx\_client.py", line 1694, in _send_handling_redirects
+    response = await self._send_single_request(request)
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\httpx\_client.py", line 1730, in _send_single_request
+    response = await transport.handle_async_request(request)
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\httpx\_transports\default.py", line 393, in handle_async_request
+    with map_httpcore_exceptions():
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\contextlib.py", line 153, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\httpx\_transports\default.py", line 118, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.PoolTimeout
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\telegram\ext\_updater.py", line 400, in _get_updates_cleanup
+    await self.bot.get_updates(
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\telegram\ext\_extbot.py", line 676, in get_updates
+    updates = await super().get_updates(
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\telegram\_bot.py", line 4780, in get_updates
+    await self._post(
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\telegram\_bot.py", line 703, in _post
+    return await self._do_post(
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\telegram\ext\_extbot.py", line 372, in _do_post
+    return await super()._do_post(
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\telegram\_bot.py", line 732, in _do_post
+    result = await request.post(
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\telegram\request\_baserequest.py", line 198, in post
+    result = await self._request_wrapper(
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\telegram\request\_baserequest.py", line 305, in _request_wrapper
+    code, payload = await self.do_request(
+  File "C:\Users\LightPC\AppData\Local\Programs\Python\Python310\lib\site-packages\telegram\request\_httpxrequest.py", line 289, in do_request
+    raise TimedOut(
+telegram.error.TimedOut: Pool timeout: All connections in the connection pool are occupied. Request was *not* sent to Telegram. Consider adjusting the connection pool size or the pool timeout.
+2025-11-27 21:41:27,956 - configs.logger_config - INFO - LoRA Manager инициализирован. Путь: models/Lora
+2025-11-27 21:41:27,956 - configs.logger_config - INFO - LoRA Manager успешно инициализирован
+2025-11-27 21:41:28,058 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-11-27 21:41:28,058 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-11-27 21:41:28,081 - configs.logger_config - INFO - Запуск Telegram бота для WebUI...
+2025-11-27 21:41:30,526 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 21:41:32,908 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 21:41:33,064 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 21:41:35,456 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 21:41:39,953 - configs.logger_config - ERROR - Ошибка: Can't parse entities: can't find end of the entity starting at byte offset 240
+2025-11-27 21:41:40,261 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 22:03:55,447 - configs.logger_config - INFO - LoRA Manager инициализирован. Путь: models/Lora
+2025-11-27 22:03:55,448 - configs.logger_config - INFO - LoRA Manager успешно инициализирован
+2025-11-27 22:03:55,701 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-11-27 22:03:55,703 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-11-27 22:03:55,727 - configs.logger_config - INFO - Запуск Telegram бота для WebUI...
+2025-11-27 22:04:03,598 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 22:04:04,297 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 22:04:36,343 - configs.logger_config - ERROR - Ошибка: Can't parse entities: can't find end of the entity starting at byte offset 226
+2025-11-27 22:04:36,859 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 22:04:40,060 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 22:05:05,066 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 22:05:08,846 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 22:05:18,172 - configs.logger_config - ERROR - Ошибка: Can't parse entities: can't find end of the entity starting at byte offset 226
+2025-11-27 22:05:18,757 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 22:09:41,361 - configs.logger_config - INFO - LoRA Manager инициализирован. Путь: models/Lora
+2025-11-27 22:09:41,362 - configs.logger_config - INFO - LoRA Manager успешно инициализирован
+2025-11-27 22:09:41,524 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-11-27 22:09:41,525 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-11-27 22:09:41,589 - configs.logger_config - INFO - Запуск Telegram бота для WebUI...
+2025-11-27 22:09:54,609 - configs.logger_config - ERROR - Ошибка: Can't parse entities: can't find end of the entity starting at byte offset 206
+2025-11-27 22:09:56,121 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 22:12:33,972 - configs.logger_config - INFO - LoRA Manager инициализирован. Путь: models/Lora
+2025-11-27 22:12:33,973 - configs.logger_config - INFO - LoRA Manager успешно инициализирован
+2025-11-27 22:12:34,142 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-11-27 22:12:34,142 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-11-27 22:12:34,202 - configs.logger_config - INFO - Запуск Telegram бота для WebUI...
+2025-11-27 22:12:46,075 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 22:13:21,614 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 22:13:23,968 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 22:15:07,803 - configs.logger_config - ERROR - Ошибка: httpx.RemoteProtocolError: Server disconnected without sending a response.
+2025-11-27 22:15:10,852 - configs.logger_config - ERROR - Ошибка: httpx.ConnectError: All connection attempts failed
+2025-11-27 22:15:14,398 - configs.logger_config - ERROR - Ошибка: httpx.ConnectError: All connection attempts failed
+2025-11-27 22:15:18,696 - configs.logger_config - ERROR - Ошибка: httpx.ConnectError: All connection attempts failed
+2025-11-27 22:15:37,938 - configs.logger_config - INFO - LoRA Manager инициализирован. Путь: models/Lora
+2025-11-27 22:15:37,938 - configs.logger_config - INFO - LoRA Manager успешно инициализирован
+2025-11-27 22:15:38,088 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-11-27 22:15:38,089 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-11-27 22:15:38,115 - configs.logger_config - INFO - Запуск Telegram бота для WebUI...
+2025-11-27 22:15:40,491 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 22:15:50,960 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 22:16:05,409 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 22:16:37,793 - configs.logger_config - INFO - LoRA загружена: Male_Underwear__-_Boxer_briefs_untagged_132294.safetensors
+2025-11-27 22:45:51,795 - configs.logger_config - INFO - LoRA путь: C:\Users\LightPC\Desktop\stable-diffusion-webui-master\models\Lora
+2025-11-27 22:45:51,795 - configs.logger_config - INFO - LoRA путь: C:\Users\LightPC\Desktop\stable-diffusion-webui-master\models\Lora
+2025-11-27 22:45:51,795 - configs.logger_config - INFO - LoRA Manager успешно инициализирован
+2025-11-27 22:45:51,980 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-11-27 22:45:51,981 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-11-27 22:57:16,637 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-11-27 22:57:16,638 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-11-27 22:57:16,639 - configs.logger_config - INFO - LoRA Manager инициализирован. Путь: models/Lora
+2025-11-27 22:57:16,639 - configs.logger_config - INFO - LoRA Manager успешно инициализирован
+2025-11-27 22:57:16,696 - configs.logger_config - INFO - Запуск Telegram бота для WebUI...
+2025-11-27 22:58:00,898 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 23:00:31,389 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 23:00:33,500 - configs.logger_config - ERROR - Ошибка: Message is not modified: specified new message content and reply markup are exactly the same as a current content and reply markup of the message
+2025-11-27 23:00:34,343 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 23:00:35,230 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 23:00:39,608 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 23:01:28,771 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-11-27 23:01:28,772 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-11-27 23:01:28,772 - configs.logger_config - INFO - LoRA Manager инициализирован. Путь: models/Lora
+2025-11-27 23:01:28,773 - configs.logger_config - INFO - LoRA Manager успешно инициализирован
+2025-11-27 23:01:28,833 - configs.logger_config - INFO - Запуск Telegram бота для WebUI...
+2025-11-27 23:01:39,899 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 23:01:42,623 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 23:01:46,911 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 23:02:01,381 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 23:02:48,994 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-11-27 23:02:48,995 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-11-27 23:02:48,996 - configs.logger_config - INFO - LoRA Manager инициализирован. Путь: models/Lora
+2025-11-27 23:02:48,996 - configs.logger_config - INFO - LoRA Manager успешно инициализирован
+2025-11-27 23:02:49,054 - configs.logger_config - INFO - Запуск Telegram бота для WebUI...
+2025-11-27 23:02:58,364 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 23:03:02,110 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 23:03:05,241 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 23:03:10,093 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 23:03:15,336 - configs.logger_config - ERROR - Ошибка: 'LoraManager' object has no attribute 'download_lora'
+2025-11-27 23:03:16,862 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 23:15:17,891 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-11-27 23:15:17,892 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-11-27 23:15:17,892 - configs.logger_config - INFO - LoRA Manager успешно инициализирован
+2025-11-27 23:15:17,914 - configs.logger_config - INFO - Запуск Telegram бота для WebUI...
+2025-11-27 23:15:35,118 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 23:18:46,230 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-11-27 23:18:46,231 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-11-27 23:18:46,232 - configs.logger_config - INFO - LoRA Manager успешно инициализирован
+2025-11-27 23:18:46,292 - configs.logger_config - INFO - Запуск Telegram бота для WebUI...
+2025-11-27 23:19:10,131 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-27 23:20:28,011 - configs.logger_config - ERROR - Ошибка: httpx.RemoteProtocolError: Server disconnected without sending a response.
+2025-11-27 23:20:31,060 - configs.logger_config - ERROR - Ошибка: httpx.ConnectError: All connection attempts failed
+2025-11-27 23:20:41,246 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-11-27 23:20:41,247 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-11-27 23:20:41,248 - configs.logger_config - INFO - LoRA Manager успешно инициализирован
+2025-11-27 23:20:41,270 - configs.logger_config - INFO - Запуск Telegram бота для WebUI...
+2025-11-29 00:19:05,928 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-11-29 00:19:05,930 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-11-29 00:19:05,931 - configs.logger_config - INFO - LoRA Manager успешно инициализирован
+2025-11-29 00:19:05,958 - configs.logger_config - INFO - Запуск Telegram бота для WebUI...
+2025-11-29 00:20:55,643 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-29 01:00:27,726 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-29 01:01:19,562 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-29 01:01:20,853 - configs.logger_config - INFO - 🌐 Промпт переведен: '1парень, голый, нагота, лежит, 1член, тусы боксеры, кровь,' -> '1 guy, naked, nudity, lying, 1 member, boxer shorts, blood,'
+2025-11-29 01:01:20,854 - configs.logger_config - INFO - 🚀 Запуск мониторинга прогресса
+2025-11-29 01:01:20,855 - configs.logger_config - INFO - 📤 Отправка запроса на генерацию: http://127.0.0.1:7860/sdapi/v1/txt2img
+2025-11-29 01:01:22,022 - configs.logger_config - INFO - ✅ Генерация началась!
+2025-11-29 01:01:22,164 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-11-29 01:01:33,814 - configs.logger_config - INFO - 📊 Прогресс обновлен: 4.3%
+2025-11-29 01:01:36,316 - configs.logger_config - INFO - 📊 Прогресс обновлен: 7.7%
+2025-11-29 01:01:40,105 - configs.logger_config - INFO - 📊 Прогресс обновлен: 11.0%
+2025-11-29 01:01:43,720 - configs.logger_config - INFO - 📊 Прогресс обновлен: 14.3%
+2025-11-29 01:01:47,345 - configs.logger_config - INFO - 📊 Прогресс обновлен: 17.7%
+2025-11-29 01:01:50,992 - configs.logger_config - INFO - 📊 Прогресс обновлен: 21.0%
+2025-11-29 01:01:54,620 - configs.logger_config - INFO - 📊 Прогресс обновлен: 24.3%
+2025-11-29 01:01:59,195 - configs.logger_config - INFO - 📊 Прогресс обновлен: 27.7%
+2025-11-29 01:02:01,620 - configs.logger_config - INFO - 📊 Прогресс обновлен: 31.0%
+2025-11-29 01:02:05,274 - configs.logger_config - INFO - 📊 Прогресс обновлен: 34.3%
+2025-11-29 01:02:10,156 - configs.logger_config - INFO - 📊 Прогресс обновлен: 37.7%
+2025-11-29 01:02:12,677 - configs.logger_config - INFO - 📊 Прогресс обновлен: 41.0%
+2025-11-29 01:02:16,417 - configs.logger_config - INFO - 📊 Прогресс обновлен: 44.3%
+2025-11-29 01:02:19,002 - configs.logger_config - INFO - 📊 Прогресс обновлен: 47.7%
+2025-11-29 01:02:22,626 - configs.logger_config - INFO - 📊 Прогресс обновлен: 51.0%
+2025-11-29 01:02:26,242 - configs.logger_config - INFO - 📊 Прогресс обновлен: 54.3%
+2025-11-29 01:02:29,800 - configs.logger_config - INFO - 📊 Прогресс обновлен: 57.7%
+2025-11-29 01:02:33,444 - configs.logger_config - INFO - 📊 Прогресс обновлен: 61.0%
+2025-11-29 01:02:37,056 - configs.logger_config - INFO - 📊 Прогресс обновлен: 64.3%
+2025-11-29 01:02:40,733 - configs.logger_config - INFO - 📊 Прогресс обновлен: 67.7%
+2025-11-29 01:02:45,597 - configs.logger_config - INFO - 📊 Прогресс обновлен: 71.0%
+2025-11-29 01:02:46,884 - configs.logger_config - INFO - 📊 Прогресс обновлен: 74.3%
+2025-11-29 01:02:50,630 - configs.logger_config - INFO - 📊 Прогресс обновлен: 77.7%
+2025-11-29 01:02:54,310 - configs.logger_config - INFO - 📊 Прогресс обновлен: 81.0%
+2025-11-29 01:02:58,108 - configs.logger_config - INFO - 📊 Прогресс обновлен: 84.3%
+2025-11-29 01:03:01,879 - configs.logger_config - INFO - 📊 Прогресс обновлен: 87.7%
+2025-11-29 01:03:05,495 - configs.logger_config - INFO - 📊 Прогресс обновлен: 91.0%
+2025-11-29 01:03:09,104 - configs.logger_config - INFO - 📊 Прогресс обновлен: 94.3%
+2025-11-29 01:03:12,728 - configs.logger_config - INFO - 📊 Прогресс обновлен: 97.7%
+2025-11-29 01:03:58,119 - configs.logger_config - INFO - 📊 Прогресс обновлен: 100.0%
+2025-11-29 01:03:58,248 - configs.logger_config - INFO - 🎉 Генерация завершена!
+2025-11-29 01:03:59,226 - configs.logger_config - INFO - 📥 Получен ответ: 200
+2025-11-29 01:04:02,253 - configs.logger_config - INFO - 🎭 Добавлена реакция: 🔥
+2025-11-29 01:04:02,255 - configs.logger_config - INFO - ✅ ИЗОБРАЖЕНИЕ УСПЕШНО СГЕНЕРИРОВАНО И ОТПРАВЛЕНО
+2025-11-29 01:04:04,686 - configs.logger_config - INFO - Лог с фото отправлен в логгер-бот: generated_images/image_20251129_010359_1парень_голый_нагота_лежит_1член_тусы_боксеры.png
+2025-11-29 01:04:11,002 - configs.logger_config - INFO - Лог отправлен в логгер-бот
+2025-11-29 01:04:16,585 - configs.logger_config - INFO - 🌐 Промпт переведен: 'порно' -> 'porn'
+2025-11-29 01:04:16,586 - configs.logger_config - INFO - 🚀 Запуск мониторинга прогресса
+2025-11-29 01:04:16,586 - configs.logger_config - INFO - 📤 Отправка запроса на генерацию: http://127.0.0.1:7860/sdapi/v1/txt2img
+2025-11-29 01:04:17,744 - configs.logger_config - INFO - ✅ Генерация началась!
+2025-11-29 01:04:17,864 - configs.logger_config - INFO - 📊 Прогресс обновлен: 1.0%
+2025-11-29 01:04:34,423 - configs.logger_config - INFO - 📊 Прогресс обновлен: 4.3%
+2025-11-29 01:04:35,643 - configs.logger_config - INFO - 📊 Прогресс обновлен: 7.7%
+2025-11-29 01:04:38,075 - configs.logger_config - INFO - 📊 Прогресс обновлен: 11.0%
+2025-11-29 01:04:40,504 - configs.logger_config - INFO - 📊 Прогресс обновлен: 14.3%
+2025-11-29 01:04:42,931 - configs.logger_config - INFO - 📊 Прогресс обновлен: 17.7%
+2025-11-29 01:04:45,344 - configs.logger_config - INFO - 📊 Прогресс обновлен: 21.0%
+2025-11-29 01:04:47,759 - configs.logger_config - INFO - 📊 Прогресс обновлен: 24.3%
+2025-11-29 01:04:50,215 - configs.logger_config - INFO - 📊 Прогресс обновлен: 27.7%
+2025-11-29 01:04:52,638 - configs.logger_config - INFO - 📊 Прогресс обновлен: 31.0%
+2025-11-29 01:04:55,054 - configs.logger_config - INFO - 📊 Прогресс обновлен: 34.3%
+2025-11-29 01:04:58,677 - configs.logger_config - INFO - 📊 Прогресс обновлен: 37.7%
+2025-11-29 01:04:59,992 - configs.logger_config - INFO - 📊 Прогресс обновлен: 41.0%
+2025-11-29 01:05:02,548 - configs.logger_config - INFO - 📊 Прогресс обновлен: 44.3%
+2025-11-29 01:05:04,929 - configs.logger_config - INFO - 📊 Прогресс обновлен: 47.7%
+2025-11-29 01:05:07,325 - configs.logger_config - INFO - 📊 Прогресс обновлен: 51.0%
+2025-11-29 01:05:09,825 - configs.logger_config - INFO - 📊 Прогресс обновлен: 54.3%
+2025-11-29 01:05:12,250 - configs.logger_config - INFO - 📊 Прогресс обновлен: 57.7%
+2025-11-29 01:05:14,692 - configs.logger_config - INFO - 📊 Прогресс обновлен: 61.0%
+2025-11-29 01:05:17,193 - configs.logger_config - INFO - 📊 Прогресс обновлен: 64.3%
+2025-11-29 01:05:19,669 - configs.logger_config - INFO - 📊 Прогресс обновлен: 67.7%
+2025-11-29 01:05:22,077 - configs.logger_config - INFO - 📊 Прогресс обновлен: 71.0%
+2025-11-29 01:05:23,261 - configs.logger_config - INFO - 📊 Прогресс обновлен: 74.3%
+2025-11-29 01:05:25,655 - configs.logger_config - INFO - 📊 Прогресс обновлен: 77.7%
+2025-11-29 01:05:29,257 - configs.logger_config - INFO - 📊 Прогресс обновлен: 81.0%
+2025-11-29 01:05:31,652 - configs.logger_config - INFO - 📊 Прогресс обновлен: 84.3%
+2025-11-29 01:05:34,054 - configs.logger_config - INFO - 📊 Прогресс обновлен: 87.7%
+2025-11-29 01:05:36,534 - configs.logger_config - INFO - 📊 Прогресс обновлен: 91.0%
+2025-11-29 01:05:38,998 - configs.logger_config - INFO - 📊 Прогресс обновлен: 94.3%
+2025-11-29 01:05:40,328 - configs.logger_config - INFO - 📊 Прогресс обновлен: 97.7%
+2025-11-29 01:06:26,394 - configs.logger_config - INFO - 📊 Прогресс обновлен: 100.0%
+2025-11-29 01:06:26,592 - configs.logger_config - INFO - 🎉 Генерация завершена!
+2025-11-29 01:06:53,941 - configs.logger_config - ERROR - ❌ Ошибка запроса генерации: ('Connection aborted.', ConnectionResetError(10054, 'Удаленный хост принудительно разорвал существующее подключение', None, 10054, None))
+2025-11-29 01:06:53,944 - configs.logger_config - ERROR - 💥 КРИТИЧЕСКАЯ ОШИБКА: ('Connection aborted.', ConnectionResetError(10054, 'Удаленный хост принудительно разорвал существующее подключение', None, 10054, None))
+2025-11-29 01:17:13,656 - configs.logger_config - INFO - Переводчик успешно инициализирован
+2025-11-29 01:17:13,658 - configs.logger_config - INFO - 📁 Загружено 4 активных пользователей
+2025-11-29 01:17:13,659 - configs.logger_config - INFO - LoRA Manager успешно инициализирован
+2025-11-29 01:17:13,721 - configs.logger_config - INFO - Запуск Telegram бота для WebUI...
+2025-11-29 01:18:00,100 - configs.logger_config - ERROR - Ошибка: httpx.RemoteProtocolError: Server disconnected without sending a response.
+2025-11-29 01:18:03,145 - configs.logger_config - ERROR - Ошибка: httpx.ConnectError: All connection attempts failed
+2025-11-29 01:18:06,698 - configs.logger_config - ERROR - Ошибка: httpx.ConnectError: All connection attempts failed
+2025-11-29 01:18:10,994 - configs.logger_config - ERROR - Ошибка: httpx.ConnectError: All connection attempts failed
+2025-11-29 01:18:16,420 - configs.logger_config - ERROR - Ошибка: httpx.ConnectError: All connection attempts failed
+2025-11-29 01:18:23,535 - configs.logger_config - ERROR - Ошибка: httpx.ConnectError: All connection attempts failed
+2025-11-29 01:18:33,171 - configs.logger_config - ERROR - Ошибка: httpx.ConnectError: All connection attempts failed
+2025-11-29 01:18:46,613 - configs.logger_config - ERROR - Ошибка: httpx.ConnectError: All connection attempts failed
+2025-11-29 01:19:05,741 - configs.logger_config - ERROR - Ошибка: httpx.ConnectError: All connection attempts failed
+2025-11-29 01:19:33,414 - configs.logger_config - ERROR - Ошибка: httpx.ConnectError: All connection attempts failed
+2025-11-29 01:20:05,455 - configs.logger_config - ERROR - Ошибка: httpx.ConnectError: All connection attempts failed
+2025-11-29 01:20:37,504 - configs.logger_config - ERROR - Ошибка: httpx.ConnectError: All connection attempts failed
+2025-11-29 01:21:09,555 - configs.logger_config - ERROR - Ошибка: httpx.ConnectError: All connection attempts failed
+2025-11-29 01:21:41,610 - configs.logger_config - ERROR - Ошибка: httpx.ConnectError: All connection attempts failed
